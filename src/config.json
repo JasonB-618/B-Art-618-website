@@ -10,9 +10,11 @@
   },
 
   "affiliate": {
-    "_how_to": "Every Buy button is built from product_link. {handle} is replaced with the product's handle on bioenergetics.co. Add your affiliate code here, e.g. https://bioenergetics.co/products/{handle}?ref=YOURCODE, then run: python3 src/build.py",
-    "product_link": "https://bioenergetics.co/products/{handle}",
-    "store_link": "https://bioenergetics.co/collections/all"
+    "_how_to": "Shopify Collabs partnership with Bio Arc Energetics (10% commission). Every Buy button is built from product_link, which applies discount code BART and the Collabs tracking id, then opens the product. {handle} is replaced with the product's handle on bioenergetics.co. If the code changes, update product_link, store_link and discount_code here, then run: python3 src/build.py. Original note: {handle} is replaced with the product's handle on bioenergetics.co. Add your affiliate code here, e.g. https://bioenergetics.co/products/{handle}?ref=YOURCODE, then run: python3 src/build.py",
+    "product_link": "https://bioenergetics.co/discount/BART?dt_id=3811686&redirect=/products/{handle}",
+    "store_link": "https://bioenergetics.co/BART",
+    "discount_code": "BART",
+    "discount_text": "5% off your whole order"
   },
 
   "currency_label": "US$",

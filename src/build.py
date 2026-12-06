@@ -616,6 +616,7 @@ def build_product(p):
         <div class="price-row"><span class="price price-lg">{price(p)}</span>{stock}</div>
         <p class="pdp-summary">{E(p['summary'])}</p>
         <a class="btn btn-gold btn-block" href="{E(url)}" target="_blank" rel="sponsored noopener" data-buy>{buy_label} {EXT}</a>
+        {f'<p class="fine code-note">Code <strong>{E(CFG["affiliate"]["discount_code"])}</strong> is applied for you: {E(CFG["affiliate"].get("discount_text", ""))}.</p>' if CFG["affiliate"].get("discount_code") else ''}
         <p class="fine">You'll check out securely on bioenergetics.co, and the maker ships direct. B-Art 618 may earn a commission at no extra cost to you. <a href="{root}disclosure/">Disclosure</a></p>
         <ul class="ticks">{ticks}</ul>
         <dl class="specs">{specs}</dl>
