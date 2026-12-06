@@ -1,0 +1,32 @@
+{
+  "site_name": "B-Art 618",
+  "base_url": "https://www.b-art618.com",
+  "description": "B-Art 618 curates handcrafted golden-ratio tools in copper, silver and gold for your space, water, light and body. Made by Bio Arc Energetics.",
+
+  "maker": {
+    "name": "Bio Arc Energetics",
+    "url": "https://bioenergetics.co",
+    "products_feed": "https://bioenergetics.co/products.json?limit=250"
+  },
+
+  "affiliate": {
+    "_how_to": "Every Buy button is built from product_link. {handle} is replaced with the product's handle on bioenergetics.co. Add your affiliate code here, e.g. https://bioenergetics.co/products/{handle}?ref=YOURCODE, then run: python3 src/build.py",
+    "product_link": "https://bioenergetics.co/products/{handle}",
+    "store_link": "https://bioenergetics.co/collections/all"
+  },
+
+  "currency_label": "US$",
+
+  "newsletter": {
+    "_how_to": "Paste a form endpoint (Formspree, Buttondown, Mailchimp, Kit...) to switch the sign-up form on. Left empty, the form is hidden so no sign-ups are lost.",
+    "action": ""
+  },
+
+  "social": {
+    "instagram": "",
+    "facebook": "",
+    "youtube": ""
+  },
+
+  "contact_email": ""
+}
