@@ -78,38 +78,6 @@ def img(p, file, size=""):
     return f"assets/img/products/{p['slug']}/{file}{size}.webp"
 
 
-def golden_spiral_svg(cls="", stroke="currentColor", width=1.2):
-    """Classic Fibonacci-square golden spiral, returned as inline SVG."""
-    fib = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55]
-    x0 = y0 = 0
-    x1 = y1 = 1
-    squares = [(0, 0, 1)]
-    path = ["M 0 1", "A 1 1 0 0 1 1 0"]
-    for i, s in enumerate(fib[1:], start=1):
-        d = (i - 1) % 4
-        if d == 0:    # right
-            x, y = x1, y0
-            path.append(f"A {s} {s} 0 0 1 {x + s} {y + s}")
-        elif d == 1:  # down
-            x, y = x0, y1
-            path.append(f"A {s} {s} 0 0 1 {x} {y + s}")
-        elif d == 2:  # left
-            x, y = x0 - s, y0
-            path.append(f"A {s} {s} 0 0 1 {x} {y}")
-        else:         # up
-            x, y = x0, y0 - s
-            path.append(f"A {s} {s} 0 0 1 {x + s} {y}")
-        squares.append((x, y, s))
-        x0, y0, x1, y1 = min(x0, x), min(y0, y), max(x1, x + s), max(y1, y + s)
-    pad = 1
-    vb = f"{x0 - pad} {y0 - pad} {x1 - x0 + 2 * pad} {y1 - y0 + 2 * pad}"
-    rects = "".join(f'<rect x="{x}" y="{y}" width="{s}" height="{s}"/>' for x, y, s in squares)
-    return (f'<svg class="{cls}" viewBox="{vb}" fill="none" aria-hidden="true">'
-            f'<g class="gs-grid" stroke="{stroke}" stroke-width="{width * 0.35}" vector-effect="non-scaling-stroke">{rects}</g>'
-            f'<path class="gs-path" d="{" ".join(path)}" stroke="{stroke}" stroke-width="{width * 0.12:.3f}" '
-            f'stroke-linecap="round" pathLength="1"/></svg>')
-
-
 def log_spiral_path(cx, cy, r_max, turns=2.0, steps=160):
     b = math.log((1 + 5 ** 0.5) / 2) / (math.pi / 2)
     t_max = turns * 2 * math.pi
@@ -122,12 +90,50 @@ def log_spiral_path(cx, cy, r_max, turns=2.0, steps=160):
     return "M " + " L ".join(pts)
 
 
-LOGO_MARK = (
-    '<svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">'
-    '<circle cx="16" cy="16" r="14.5" stroke="currentColor" stroke-width="1"/>'
-    f'<path d="{log_spiral_path(16, 16, 11.5, 2.0)}" stroke="currentColor" stroke-width="1.15" stroke-linecap="round"/>'
-    "</svg>"
-)
+def nautilus_svg(cls="mark", box=32, pad=1.4, stroke="currentColor", w_outer=1.15, w_sep=0.55, sep_opacity=0.8):
+    """A simplified nautilus drawn from the B-Art 618 shell: about 2.6 whorls,
+    a radius that triples each turn, an open body chamber and curved chamber walls."""
+    b = math.log(3.0) / (2 * math.pi)
+    T, rot = 2.6 * 2 * math.pi, 0.77
+    a = 1 / math.exp(b * T)
+
+    def P(t, k=1.0):
+        r = a * math.exp(b * t) * k
+        return r * math.cos(t + rot), r * math.sin(t + rot)
+
+    outer = [P(1.2 + (T - 1.2) * i / 220) for i in range(221)]
+    xs, ys = [x for x, _ in outer], [y for _, y in outer]
+    x0, y0 = min(xs), min(ys)
+    sc = (box - 2 * pad) / max(max(xs) - x0, max(ys) - y0)
+    ox = (box - (max(xs) - x0) * sc) / 2
+    oy = (box - (max(ys) - y0) * sc) / 2
+
+    def f(pt):
+        return f"{(pt[0] - x0) * sc + ox:.2f} {(pt[1] - y0) * sc + oy:.2f}"
+
+    ax, ay = P(T)
+    bx, by = P(T - 2 * math.pi)
+    mx, my = (ax + bx) / 2, (ay + by) / 2
+    lip = f"M {f((ax, ay))} Q {f((mx * .72, my * .72))} {f((bx, by))}"
+    seps = []
+    for k in range(15):
+        t = T - 2 * math.pi * 0.42 - 2 * math.pi * 1.25 * k / 15
+        if t - 2 * math.pi < 1.4:
+            break
+        seps.append(f"M {f(P(t))} Q {f(P(t - 0.55, 0.62))} {f(P(t - 2 * math.pi))}")
+    return (
+        f'<svg class="{cls}" viewBox="0 0 {box} {box}" fill="none" stroke="{stroke}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+        f'<path d="M {" L ".join(f(p) for p in outer)} {lip[1:]}" stroke-width="{w_outer}"/>'
+        f'<path d="{"".join(seps)}" stroke-width="{w_sep}" opacity="{sep_opacity}"/></svg>'
+    )
+
+
+LOGO_MARK = nautilus_svg()
+WORDMARK = '<img class="wordmark-img" src="{root}assets/img/brand/wordmark.webp" width="511" height="96" alt="B-Art 618">'
+SHELL_IMG = ('<img class="{cls}" src="{root}assets/img/brand/shell-gold.webp" '
+             'srcset="{root}assets/img/brand/shell-gold-360.webp 360w, {root}assets/img/brand/shell-gold.webp 711w" '
+             'sizes="{sizes}" width="711" height="876" alt="" loading="{loading}" decoding="async">')
+
 
 ARROW = '<svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 EXT = '<svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4h9v9M16 4 5 15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -179,7 +185,7 @@ def header(root, active="", solid=False):
 <header class="site-header" data-header>
   <div class="announce"><p><span>Curated from <strong>{E(MAKER)}</strong></span><i>·</i><span>Handcrafted in copper, silver &amp; gold</span><i>·</i><span>Secure checkout with the maker</span></p></div>
   <nav class="nav" aria-label="Main">
-    <a class="logo" href="{root}" aria-label="B-Art 618 home">{LOGO_MARK}<span class="wordmark">B·ART<sup>618</sup></span></a>
+    <a class="logo" href="{root}" aria-label="B-Art 618 home">{LOGO_MARK}{WORDMARK.format(root=root)}</a>
     <ul class="nav-links" id="menu">
       {link("shop/", "Shop all", "shop")}
       {cats}
@@ -201,7 +207,7 @@ def footer(root):
     return f"""<footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <a class="logo" href="{root}">{LOGO_MARK}<span class="wordmark">B·ART<sup>618</sup></span></a>
+      <a class="logo" href="{root}" aria-label="B-Art 618 home">{LOGO_MARK}{WORDMARK.format(root=root)}</a>
       <p>Be your own art. Tools for living in golden proportion, curated for resonance and structure.</p>
       <div class="footer-social">{socials}{contact}</div>
     </div>
@@ -336,6 +342,7 @@ def build_home():
   <canvas class="hero-canvas" data-phyllo aria-hidden="true"></canvas>
   <div class="hero-glow" aria-hidden="true"></div>
   <div class="hero-inner">
+    <div class="hero-emblem reveal" aria-hidden="true">{SHELL_IMG.format(cls="shell", root=root, sizes="140px", loading="eager")}</div>
     <p class="eyebrow reveal">φ = 1.618 · Resonance &amp; structure</p>
     <h1 class="display reveal">Live in <em class="gold-text">golden</em><br>proportion.</h1>
     <p class="hero-lede reveal">Handcrafted instruments in copper, silver and gold for your space, your water, your light and your body. Every one is drawn from the same number.</p>
@@ -408,13 +415,13 @@ def build_home():
 <section class="section dark why" id="why-618">
   <div class="wrap why-grid">
     <div class="why-visual reveal" aria-hidden="true">
-      {golden_spiral_svg("golden-spiral", "#c9a45c", 1.4)}
+      {SHELL_IMG.format(cls="why-shell", root=root, sizes="(max-width: 960px) 80vw, 520px", loading="lazy")}
       <div class="phi-number"><span data-count="1.618">1.618</span></div>
     </div>
     <div class="why-copy reveal">
       <p class="eyebrow">Why 618</p>
       <h2 class="h2">The proportion of growth that <em>keeps its shape</em>.</h2>
-      <p class="sub">The golden ratio, φ ≈ 1.618, shows up wherever life grows and keeps its character: in the sunflower head, the nautilus shell, the branching of a lung and the spiral of moving water. <strong>618</strong> is its signature, and it's the measure every object here is built around.</p>
+      <p class="sub">The golden ratio, φ ≈ 1.618, shows up wherever life grows and keeps its character: in the nautilus shell of our emblem, the sunflower head, the branching of a lung and the spiral of moving water. <strong>618</strong> is its signature, and it's the measure every object here is built around.</p>
       <div class="principles">
         <article>
           <svg viewBox="0 0 40 40" aria-hidden="true"><path d="{log_spiral_path(20, 20, 17, 1.75)}" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
@@ -705,12 +712,9 @@ def build_meta_files():
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
     write("CNAME", BASE.split("://", 1)[1] + "\n")
     write(".nojekyll", "")
-    fav = (
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">'
-        '<rect width="32" height="32" rx="7" fill="#0a0910"/>'
-        '<circle cx="16" cy="16" r="12.5" fill="none" stroke="#c9a45c" stroke-width="1.2"/>'
-        f'<path d="{log_spiral_path(16, 16, 10, 2.0)}" fill="none" stroke="#e6d3a3" stroke-width="1.4" stroke-linecap="round"/></svg>\n'
-    )
+    fav = nautilus_svg(cls="", box=32, pad=5, stroke="#e6d3a3", w_outer=1.6, w_sep=0.8, sep_opacity=0.85).replace(
+        '<svg class=""', '<svg xmlns="http://www.w3.org/2000/svg"').replace(
+        ' aria-hidden="true">', '><rect width="32" height="32" rx="7" fill="#0a0910" stroke="none"/>', 1) + "\n"
     write("assets/img/favicon.svg", fav)
 
 

@@ -94,6 +94,9 @@ ul,ol{margin:0;padding:0;list-style:none}
 .logo .mark{width:34px;height:34px;color:var(--gold);transition:transform 1.2s var(--ease)}
 .logo:hover .mark{transform:rotate(-137.5deg)}
 .wordmark{font-family:var(--serif);font-size:1.55rem;font-weight:500;letter-spacing:.14em;color:var(--cream);line-height:1}
+.wordmark-img{display:block;height:23px;width:auto}
+.site-footer .wordmark-img{height:28px}
+.hero-emblem .shell{display:block;width:clamp(78px,9vw,118px);height:auto;margin:0 auto 1.6rem;filter:drop-shadow(0 0 26px rgba(201,164,92,.35))}
 .wordmark sup{font-family:var(--sans);font-size:.55rem;letter-spacing:.12em;color:var(--gold);margin-left:.3em;vertical-align:.95em;font-weight:500}
 .nav-links{display:flex;gap:clamp(1rem,2.2vw,2.1rem);margin-left:auto}
 .nav-links a{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--text);opacity:.86;position:relative;padding:.4rem 0;transition:color .3s,opacity .3s}
@@ -208,11 +211,9 @@ ul,ol{margin:0;padding:0;list-style:none}
 .why{overflow:hidden;background:radial-gradient(80% 70% at 20% 50%,#1b1736 0%,var(--bg) 70%)}
 .why-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(2rem,6vw,6rem);align-items:center}
 .why-visual{position:relative}
-.golden-spiral{width:100%;height:auto;overflow:visible}
-.golden-spiral .gs-grid{opacity:.22}
-.golden-spiral .gs-path{stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 6px rgba(201,164,92,.45));transition:stroke-dashoffset 3.2s var(--ease) .2s}
-.why-visual.in .gs-path{stroke-dashoffset:0}
-.phi-number{position:absolute;left:41%;bottom:4%;font-family:var(--serif);font-size:clamp(3.4rem,8vw,6.8rem);line-height:1;font-weight:300}
+.why-shell{display:block;width:min(100%,470px);height:auto;margin:0 auto;filter:drop-shadow(0 0 42px rgba(201,164,92,.22));transform:rotate(-14deg) scale(.94);transition:transform 2.6s var(--ease) .15s}
+.why-visual.in .why-shell{transform:none}
+.phi-number{position:relative;text-align:center;margin-top:.6rem;font-family:var(--serif);font-size:clamp(2.6rem,5vw,4.2rem);line-height:1;font-weight:300}
 .phi-number span{background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
 .why-copy .sub{margin:1.3rem 0 2.6rem}
 .why-copy strong{color:var(--gold-2);font-weight:500}
@@ -402,6 +403,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   .nav-cta{display:none}
   .menu-toggle{margin-left:auto}
   .wordmark{font-size:1.35rem}
+  .wordmark-img{height:19px}
   .hero{padding-bottom:9rem}
   .hero-trust{gap:.6rem 1.4rem;bottom:1.6rem;font-size:.64rem}
   .hero-trust strong{font-size:1.2rem}
@@ -420,5 +422,5 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
   .js .reveal{opacity:1;transform:none}
-  .golden-spiral .gs-path{stroke-dashoffset:0}
+  .why-shell{transform:none}
 }
