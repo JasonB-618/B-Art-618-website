@@ -3,8 +3,8 @@
     {
       "key": "space",
       "name": "Space",
-      "title": "Harmonise your space",
-      "blurb": "Gold-plated copper antennas for the routers, phones and rooms you live with.",
+      "title": "Golden geometry for your space",
+      "blurb": "Gold-plated copper discs and spirals, drawn in golden-ratio rings, for desks, walls and the rooms you live in.",
       "cover": [
         "spiral-fractal-antenna",
         "01"
@@ -13,8 +13,8 @@
     {
       "key": "water",
       "name": "Water",
-      "title": "Restore the spiral to water",
-      "blurb": "Vortex technology after Viktor Schauberger, cast in copper and silver.",
+      "title": "The spiral, in water",
+      "blurb": "Vortex forms inspired by Viktor Schauberger, cast in copper and silver.",
       "cover": [
         "biovortexer-bottle",
         "06"
@@ -24,7 +24,7 @@
       "key": "light",
       "name": "Light",
       "title": "Light, given structure",
-      "blurb": "Five wavelengths, folded through a golden-ratio reflective grating.",
+      "blurb": "Five wavelengths, reflected through a golden-ratio grating.",
       "cover": [
         "coherent-light-therapy",
         "04"
@@ -34,7 +34,7 @@
       "key": "wear",
       "name": "Wear & Carry",
       "title": "The golden measure, close to you",
-      "blurb": "A hand-cast pendant and a wallet-sized resonant card.",
+      "blurb": "A hand-cast pendant and a wallet-sized golden-ratio card.",
       "cover": [
         "sacred-geometry-pendant",
         "01"
@@ -44,36 +44,40 @@
   "shared": {
     "harmonizer": [
       {
-        "h": "The divine proportion, drawn in copper",
-        "p": "At the heart of every Bio Arc Harmonizer is the golden ratio, φ ≈ 1.618. It's the proportion of growth that keeps its shape, found in galaxies, sunflowers, shells and the human body, and it has guided sacred architecture, music and art for thousands of years. Here it sets the spacing of every concentric ring."
+        "h": "The golden ratio, drawn in copper",
+        "p": "At the heart of every Bio Arc Harmonizer is the golden ratio, φ ≈ 1.618. Its rings are spaced so that each one relates to the next by that proportion, the same rhythm that sets the spirals of a sunflower head. It's an object designed to be looked at, placed and lived with."
       },
       {
-        "h": "After Lakhovsky's Multi-Wave Oscillator",
-        "p": "In the 1930s the French inventor Georges Lakhovsky proposed that living cells behave like tiny oscillating circuits, and he built his Multi-Wave Oscillator around nested, open rings. The Harmonizer reinterprets those antenna principles as a flat, precision-engineered disc you can place anywhere."
+        "h": "Inspired by Lakhovsky's rings",
+        "p": "In the 1930s the French inventor Georges Lakhovsky built his Multi-Wave Oscillator around nested, open rings. His health theories were never accepted by medicine, but the form is striking. The Harmonizer reinterprets those nested rings as a flat, precisely made disc."
       },
       {
         "h": "Why gold-plated copper",
-        "p": "Copper is one of the most conductive metals on Earth, and a gold finish keeps it bright and stable. The concentric fractal geometry is designed to interact with the ambient electromagnetic fields of your devices and rooms across a broad harmonic spectrum. It needs no power."
+        "p": "Copper is one of the most conductive metals on Earth, and a gold finish keeps it bright and stable for years. The disc needs no power and nothing to maintain. The maker describes it as an antenna; B-Art618 offers it as a piece of golden-ratio design, not as protection from anything."
       }
     ],
     "vortex": [
       {
         "h": "The Schauberger principle",
-        "p": "The Austrian naturalist Viktor Schauberger spent his life watching water. In a mountain stream it spirals inward, cools and gathers itself. Pushed through straight pipes under pressure, it loses that motion. The BioVortexer's internal geometry is designed to restart the self-organising vortex inside your plumbing, so water leaves the walls and moves the way it does in nature."
+        "p": "The Austrian naturalist Viktor Schauberger spent his life watching water. In a mountain stream it spirals inward as it moves. Pushed through straight pipes under pressure, it doesn't. The BioVortexer's internal geometry is inspired by his work: it's designed to set water spiralling as it passes through your plumbing."
       },
       {
-        "h": "Structured, coherent water",
-        "p": "\"Structured\" or \"coherent\" water describes water whose molecules are thought to settle into a more ordered state. Researchers are still actively exploring and debating it, and it is the idea at the centre of the BioVortexer range: give water back its natural spiral and let it reorganise."
+        "h": "An idea, not a health claim",
+        "p": "\"Structured\" or \"coherent\" water is the idea behind the BioVortexer range: that water's motion matters as much as its contents. It is a philosophy and an open area of debate, not established science. A BioVortexer is not a water filter or treatment system, and it doesn't make water safer to drink."
       },
       {
         "h": "How it fits",
-        "p": "BioVortexer units install inline as a filter inset in your supply line. Water passes through the vortex chamber and flows on to every tap, shower and appliance downstream. No electricity and no moving parts. Each unit is made to order."
+        "p": "BioVortexer units install inline as an inset in your supply line, ideally by a licensed plumber. Water passes through the vortex chamber and flows on downstream. No electricity and no moving parts. Each unit is made to order."
       }
     ],
     "vortex-short": [
       {
         "h": "The Schauberger principle",
-        "p": "The Austrian naturalist Viktor Schauberger spent his life watching water. In a mountain stream it spirals inward, cools and gathers itself. Pushed through straight pipes under pressure, it loses that motion. The BioVortexer's internal geometry is designed to restart the self-organising vortex inside your plumbing, so water leaves the walls and moves the way it does in nature."
+        "p": "The Austrian naturalist Viktor Schauberger spent his life watching water. In a mountain stream it spirals inward as it moves. Pushed through straight pipes under pressure, it doesn't. The BioVortexer's internal geometry is inspired by his work: it's designed to set water spiralling as it passes through your plumbing."
+      },
+      {
+        "h": "An idea, not a health claim",
+        "p": "\"Structured\" or \"coherent\" water is the idea behind the BioVortexer range: that water's motion matters as much as its contents. It is a philosophy and an open area of debate, not established science. A BioVortexer is not a water filter or treatment system, and it doesn't make water safer to drink."
       }
     ]
   },
@@ -81,17 +85,17 @@
     {
       "slug": "coherent-light-therapy",
       "handle": "introducing-bio-arc-coherent-light-therapy-a-new-frontier-in-light-technologywe-are-excited-to-announce-the-official-launch-of-our-bio-arc-coherent-light-therapy-device-bringing-together-photobiomodulation-harmonic-geometry-and-structured-light-interf",
-      "name": "Coherent Light Therapy Device",
+      "name": "Bio Arc Coherent Light Device",
       "category": "light",
-      "price": 393,
+      "price": 391,
       "badge": "New · Launch edition",
       "featured": true,
-      "tagline": "Five wavelengths, folded through golden geometry.",
-      "summary": "A pocket-sized photobiomodulation light with a difference. Use it directly, or shine it through a gold-plated Bio Arc Harmonizer: a curved, logarithmic reflective grating designed to organise light into structured interference patterns.",
+      "tagline": "Five wavelengths, reflected through golden geometry.",
+      "summary": "A pocket-sized LED light with a difference. Shine it directly, or through a gold-plated Bio Arc Harmonizer: a curved, golden-ratio reflective grating that turns the beam into patterns of interference. The maker sells it as the Coherent Light Therapy Device and makes no medical claims for it.",
       "highlights": [
         "Five LEDs: 460 nm blue, 630 & 660 nm red, 850 & 900 nm near-infrared",
-        "Three modes: conventional, Bio Arc coherent and focused",
-        "Gold-plated copper Harmonizer antenna",
+        "Three modes: direct, reflected through the Harmonizer and focused",
+        "Gold-plated copper Harmonizer grating",
         "Stainless-steel body, lithium-battery powered"
       ],
       "specs": [
@@ -124,49 +128,49 @@
         [
           "460",
           "Blue",
-          "Works at the surface: skin and photosensitive molecules.",
+          "Visible blue light, at the short end of the device's range.",
           "#4f7dff"
         ],
         [
           "630",
           "Red",
-          "The classic red band, linked with skin and collagen research.",
+          "A bright visible red.",
           "#ff4d4d"
         ],
         [
           "660",
           "Deep red",
-          "The most-studied wavelength in photobiomodulation and mitochondrial research.",
+          "The deepest visible red in the set.",
           "#d4142a"
         ],
         [
           "850",
           "Near-infrared",
-          "Invisible to the eye, it reaches deeper into tissue.",
+          "Just beyond what the eye can see. You'll see a faint glow at most.",
           "#8b2a3a"
         ],
         [
           "900",
           "Near-infrared",
-          "Extends further into the near-infrared range.",
+          "Further into the near-infrared, invisible to the eye.",
           "#5a1e2a"
         ]
       ],
       "sections": [
         {
           "h": "Light, given structure",
-          "p": "Most light devices simply point LEDs at skin. This one adds a second step. Its beam can be directed onto a Bio Arc Harmonizer, where alternating bands of light-absorbing surface and reflective gold act as a reflective diffraction grating. The bands curve inward on a logarithmic progression rather than running in parallel lines, so the reflected wavefronts overlap in converging patterns of constructive and destructive interference."
+          "p": "Most LED devices simply point light outward. This one adds a second step: its beam can be directed onto a Bio Arc Harmonizer, where alternating bands of dark surface and reflective gold act as a reflective diffraction grating. The bands curve inward on a logarithmic, golden-ratio progression rather than running in parallel lines, so the reflected light overlaps in converging patterns."
         },
         {
           "h": "Why gold",
-          "p": "Gold is highly reflective across the red and near-infrared spectrum. Laid over copper in phi-proportioned curves, it turns the Harmonizer into a structured optical and electromagnetic interface rather than a plain mirror. As light strikes the gold, it induces tiny oscillating surface currents in the metal."
+          "p": "Gold reflects red and near-infrared light very well. Laid over copper in phi-proportioned curves, it turns the Harmonizer into a patterned mirror: geometry you can watch light move through."
         },
         {
           "h": "Three ways to use it",
-          "p": "Conventional: direct blue, red and near-infrared light on a chosen area. Bio Arc coherent: light reflected through the Harmonizer disc. Focused: concentrated light using the dedicated optical accessory. Exposure times, distances and eye-protection guidance are set out in the maker's user manual."
+          "p": "Direct: blue, red and near-infrared light from the LEDs. Reflected: light bounced through the Harmonizer disc. Focused: a concentrated beam with the optical accessory. Distances, times and eye-safety guidance are in the maker's user manual. Never look into the beam."
         }
       ],
-      "note": "Experimental by design. The maker makes no medical claims and invites early users to share their experience.",
+      "note": "Experimental by design. It is not a medical device, and neither the maker nor B-Art618 claims it treats or improves any condition.",
       "images": [
         {
           "file": "01",
@@ -216,7 +220,9 @@
           "h": 788,
           "bg": "#000000"
         }
-      ]
+      ],
+      "price_aud": 605,
+      "available": true
     },
     {
       "slug": "harmonizer-disc-black",
@@ -226,12 +232,12 @@
       "price": 138,
       "badge": "180 mm",
       "featured": true,
-      "tagline": "Ancient geometry. Modern form. A field of coherence you can place anywhere.",
-      "summary": "A 180 mm solid disc of gold-plated copper, traced in concentric golden-spiral geometry. It's a modern reinterpretation of Lakhovsky's Multi-Wave Oscillator, finished in deep black.",
+      "tagline": "Ancient geometry, modern form. A golden-ratio disc for any room.",
+      "summary": "A 180 mm solid disc of gold-plated copper, traced in concentric golden-spiral geometry and finished in deep black. Its nested rings are inspired by Georges Lakhovsky's 1930s Multi-Wave Oscillator.",
       "highlights": [
         "180 mm solid disc",
-        "Gold-plated copper fractal antenna",
-        "Concentric golden-ratio geometry",
+        "Gold-plated copper, concentric ring design",
+        "Ring spacing set by the golden ratio",
         "Passive: no power, nothing to maintain"
       ],
       "specs": [
@@ -249,7 +255,7 @@
         ],
         [
           "Geometry",
-          "Concentric golden-spiral fractal antenna"
+          "Concentric golden-ratio rings"
         ],
         [
           "Power",
@@ -258,10 +264,10 @@
       ],
       "story": "harmonizer",
       "uses": [
-        "Beside a Wi-Fi router, computer or phone",
-        "Under a glass, carafe or water bottle",
-        "On a bedside table or under a pillow",
-        "Hung on a wall in a living or working space"
+        "On a desk, shelf or bedside table",
+        "Under a glass, carafe or vase",
+        "Hung on a wall as a golden-ratio artwork",
+        "In a meditation, yoga or studio space"
       ],
       "images": [
         {
@@ -288,22 +294,24 @@
           "h": 740,
           "bg": "#faf8f7"
         }
-      ]
+      ],
+      "price_aud": 212,
+      "available": true
     },
     {
       "slug": "harmonizer-disc-white",
       "handle": "bio-arc-harmonizer-disc-180mm-white-emf-harmonization-copper-gold-plated",
       "name": "Bio Arc Harmonizer Disc, White",
       "category": "space",
-      "price": 146,
+      "price": 145,
       "badge": "180 mm",
       "featured": false,
       "tagline": "The same golden geometry, in a clean white finish.",
       "summary": "A 180 mm solid disc of gold-plated copper, traced in concentric golden-spiral geometry and finished in white, so it sits quietly on a desk, a shelf or a kitchen bench.",
       "highlights": [
         "180 mm solid disc",
-        "Gold-plated copper fractal antenna",
-        "Concentric golden-ratio geometry",
+        "Gold-plated copper, concentric ring design",
+        "Ring spacing set by the golden ratio",
         "Passive: no power, nothing to maintain"
       ],
       "specs": [
@@ -321,7 +329,7 @@
         ],
         [
           "Geometry",
-          "Concentric golden-spiral fractal antenna"
+          "Concentric golden-ratio rings"
         ],
         [
           "Power",
@@ -330,10 +338,10 @@
       ],
       "story": "harmonizer",
       "uses": [
-        "Beside a Wi-Fi router, computer or phone",
-        "Under a glass, carafe or water bottle",
-        "On a bedside table or under a pillow",
-        "Hung on a wall in a living or working space"
+        "On a desk, shelf or bedside table",
+        "Under a glass, carafe or vase",
+        "Hung on a wall as a golden-ratio artwork",
+        "In a meditation, yoga or studio space"
       ],
       "images": [
         {
@@ -378,21 +386,23 @@
           "h": 788,
           "bg": "#fefefe"
         }
-      ]
+      ],
+      "price_aud": 224,
+      "available": true
     },
     {
       "slug": "harmonizer-stickers",
       "handle": "bio-arc-disc-emf-harmonization",
       "name": "Bio Arc Harmonizer Stickers, 4-Pack",
       "category": "space",
-      "price": 123,
+      "price": 122,
       "badge": "Pack of 4",
       "featured": true,
-      "tagline": "Sacred geometry, precision-engineered, in a form you can place anywhere.",
-      "summary": "Four 45 mm gold-plated copper Harmonizers with the same concentric geometry as the 180 mm disc, sized for the back of a phone, a laptop lid, a charger or a router.",
+      "tagline": "Golden-ratio geometry, precisely made, in a form you can place anywhere.",
+      "summary": "Four 45 mm gold-plated copper Harmonizers with the same concentric geometry as the 180 mm disc, sized for a notebook, a laptop lid, a phone case or a water bottle.",
       "highlights": [
         "Four 45 mm stickers",
-        "Gold-plated copper fractal antenna",
+        "Gold-plated copper, concentric ring design",
         "Same geometry as the 180 mm Harmonizer Disc",
         "Adhesive backing, passive, no power"
       ],
@@ -411,7 +421,7 @@
         ],
         [
           "Geometry",
-          "Concentric golden-spiral fractal antenna"
+          "Concentric golden-ratio rings"
         ],
         [
           "Power",
@@ -420,10 +430,10 @@
       ],
       "story": "harmonizer",
       "uses": [
-        "On the back of a phone or tablet",
-        "On a laptop lid or charger brick",
-        "On a Wi-Fi router or smart meter box",
-        "On a water bottle or travel mug"
+        "On the back of a phone or tablet case",
+        "On a laptop lid or notebook",
+        "On a water bottle or travel mug",
+        "On a mirror or window as a small reminder of φ"
       ],
       "images": [
         {
@@ -456,22 +466,24 @@
           "h": 1038,
           "bg": "#90907b"
         }
-      ]
+      ],
+      "price_aud": 188,
+      "available": true
     },
     {
       "slug": "spiral-fractal-antenna",
       "handle": "spiral-fractal-antenna-paket-of-2",
       "name": "Spiral Fractal Antenna, 2-Pack",
       "category": "space",
-      "price": 114,
+      "price": 113,
       "badge": "Pack of 2",
       "featured": false,
-      "tagline": "The spiral is nature's oldest technology.",
+      "tagline": "The spiral is nature's oldest pattern.",
       "summary": "Two counter-rotating golden-ratio spirals, layered without touching, in gold-plated copper on a holographic base. A 40 mm companion to the Bio Arc Harmonizer.",
       "highlights": [
-        "Dual counter-directional spirals with a capacitive gap",
+        "Two counter-directional spirals, layered with a gap between them",
         "Phyllotaxis geometry from 5- and 10-fold golden spirals",
-        "Ends on the same phi harmonic nodes as the Harmonizer Disc",
+        "Shares the phi proportions of the Harmonizer Disc",
         "40 mm sticker on a holographic base"
       ],
       "specs": [
@@ -499,20 +511,20 @@
       "sections": [
         {
           "h": "The geometry of growth",
-          "p": "Phyllotaxis is the spiral arrangement of seeds in a sunflower, scales on a pine cone and arms in a galaxy, and the golden ratio sets its rhythm. This antenna refines it with two golden spirals based on the numbers 5 and 10, giving a highly ordered, self-similar fractal structure."
+          "p": "Phyllotaxis is the spiral arrangement of seeds in a sunflower and scales on a pine cone, and the golden angle (about 137.5°) sets its rhythm. This piece draws on it with two golden spirals based on the numbers 5 and 10, giving an ordered, self-similar pattern."
         },
         {
           "h": "Two spirals that never touch",
-          "p": "A double-layer design sets two counter-directional spirals one over the other without contact. The gap between them creates a subtle capacitive relationship inside the geometry itself. The design is inspired in part by Viktor Schauberger's view that life emerges through dynamic, formative motion."
+          "p": "A double-layer design sets two counter-directional spirals one over the other without contact. The design is inspired in part by Viktor Schauberger's fascination with spiralling, formative motion in nature."
         },
         {
           "h": "A companion to the disc",
-          "p": "Though it looks different, the spiral antenna is built to end on the same golden-ratio harmonic nodes as the Bio Arc Harmonizer Disc. It carries the same phi-based relationships, so you can use it alongside the disc or on its own."
+          "p": "Though it looks different, the spiral is drawn on the same golden-ratio proportions as the Bio Arc Harmonizer Disc, so the two sit naturally together or work as a pair on their own."
         }
       ],
       "uses": [
-        "On phones, laptops and routers",
-        "In bedrooms, studios and treatment rooms",
+        "On a phone case, laptop or notebook",
+        "In a studio, bedroom or meditation space",
         "On a water bottle or glass",
         "Carried in a wallet or pocket"
       ],
@@ -553,21 +565,23 @@
           "h": 750,
           "bg": "#ffffff"
         }
-      ]
+      ],
+      "price_aud": 174,
+      "available": true
     },
     {
       "slug": "biovortexer-bottle",
       "handle": "bioimpeller-water-restructure-device",
       "name": "BioVortexer Bottle",
       "category": "water",
-      "price": 700,
+      "price": 696,
       "badge": "Handcrafted · First edition",
       "featured": true,
-      "tagline": "Water that moves the way nature moves it.",
-      "summary": "A portable bottle built around the Bio-Impeller, a vortex core traditionally cast in pure copper and silver that sets your water spiralling the way it does in a mountain stream.",
+      "tagline": "Water that moves the way a mountain stream moves.",
+      "summary": "A portable bottle built around the Bio-Impeller, a vortex core traditionally cast in copper and silver, designed to set your water spiralling the way it does in a mountain stream.",
       "highlights": [
-        "Bio-Impeller cast in pure copper and silver",
-        "Creates a living vortex inside the bottle",
+        "Bio-Impeller cast in copper and silver",
+        "Designed to create a vortex inside the bottle",
         "Handcrafted to order by artisan metal-casters",
         "Lead time: at least 1 month"
       ],
@@ -592,11 +606,11 @@
       "sections": [
         {
           "h": "The vortex, made portable",
-          "p": "The BioVortexer Bottle takes the principle behind the maker's inline water units and puts it in your hand. The Bio-Impeller at its base spins water into a vortex inside the bottle, giving it the spiralling motion that water has in nature."
+          "p": "The BioVortexer Bottle takes the idea behind the maker's inline units and puts it in your hand. The Bio-Impeller at its base is designed to set water turning in a vortex inside the bottle, echoing the spiral motion of water in nature."
         },
         {
           "h": "The Bio-Impeller",
-          "p": "The heart of the bottle is cast by skilled artisans in pure silver and copper. Both metals conduct exceptionally well and have been used in water vessels across many ancient cultures. Every unit is made to order, combining traditional craft with the BioVortexer's vortex geometry."
+          "p": "The heart of the bottle is cast by artisans in silver and copper, metals used in drinking vessels across many cultures. Every unit is made to order, combining traditional craft with the BioVortexer's vortex geometry."
         }
       ],
       "story": "vortex-short",
@@ -637,18 +651,20 @@
           "h": 647,
           "bg": "#052c27"
         }
-      ]
+      ],
+      "price_aud": 1076,
+      "available": false
     },
     {
       "slug": "biovortexer-booster",
       "handle": "the-biovortexer-booster-1-inch-coherent-water-technology-water-filter-inset-food-grade-nylon-certify",
       "name": "BioVortexer Booster, 1\"",
       "category": "water",
-      "price": 889,
+      "price": 885,
       "badge": "Entry model",
       "featured": false,
       "tagline": "Pure vortex motion, built for everyday flow.",
-      "summary": "The entry point to the BioVortexer line. It has the same vortex geometry, moulded in certified food-grade nylon for household and agricultural lines. No ionisation and no extras, just clean, efficient flow.",
+      "summary": "The entry point to the BioVortexer line: the same vortex geometry, moulded in certified food-grade nylon for household and agricultural lines. No extras, just the flow form.",
       "highlights": [
         "Certified food-grade nylon",
         "1-inch connection, adaptable to ½\" or ¼\"",
@@ -680,7 +696,7 @@
       "sections": [
         {
           "h": "Pure vortex, nothing added",
-          "p": "The Booster focuses on one thing: vortex motion. There's no ionisation and no energetic enhancement, just the BioVortexer's signature flow geometry in a durable, cost-effective body. It works well on its own or as a complement to the cast-metal units."
+          "p": "The Booster focuses on one thing: vortex motion. There's no ionisation and nothing added to the water, just the BioVortexer's signature flow geometry in a durable, cost-effective body. It can be used on its own or alongside the cast-metal units."
         }
       ],
       "story": "vortex",
@@ -697,21 +713,23 @@
           "h": 642,
           "bg": "#06050a"
         }
-      ]
+      ],
+      "price_aud": 1368,
+      "available": true
     },
     {
       "slug": "biovortexer-ovoid",
       "handle": "the-biovortexer-ovoid-1-inch-model-coherent-water-technology-water-filter-inset-traditionally-cast-with-pure-copper-and-silver",
       "name": "BioVortexer Ovoid, 1\"",
       "category": "water",
-      "price": 2201,
+      "price": 2191,
       "badge": "Flagship",
       "featured": false,
       "tagline": "The most refined BioVortexer, cast in Tridatu alloy.",
       "summary": "An egg-shaped inline vortex unit cast from the maker's proprietary Tridatu alloy: copper, silver and a third metal, after the sacred Balinese principle of three. It fits any 1-inch line and adapts down to ½\" or ¼\".",
       "highlights": [
         "Proprietary Tridatu alloy: copper, silver + a third metal",
-        "The maker's highest-performing BioVortexer",
+        "The maker's most refined BioVortexer",
         "1-inch connection, adaptable to ½\" or ¼\"",
         "Compact, light and traditionally cast by hand"
       ],
@@ -744,7 +762,7 @@
         },
         {
           "h": "Cast by hand",
-          "p": "Every unit is made by artisans using traditional metal-casting methods, with no mass production. Silver has long been valued for keeping water clean, and copper is one of nature's great conductors. Their ratio and form are part of the design."
+          "p": "Every unit is made by artisans using traditional metal-casting methods, with no mass production. The ratio of the metals and the egg-shaped form are part of the design."
         }
       ],
       "story": "vortex",
@@ -761,14 +779,16 @@
           "h": 682,
           "bg": "#ffffff"
         }
-      ]
+      ],
+      "price_aud": 3387,
+      "available": true
     },
     {
       "slug": "biovortexer-max-flow",
       "handle": "biovortexer-water-restructure-the-most-powerful-device-on-the-planet-make-with-copper-and-silver-metals",
       "name": "BioVortexer Max Flow, 1½\"",
       "category": "water",
-      "price": 2101,
+      "price": 2091,
       "badge": "Heavy duty",
       "featured": false,
       "tagline": "Industrial-grade vortex for water that works hard.",
@@ -776,7 +796,7 @@
       "highlights": [
         "1½-inch bore for high flow rates",
         "Cast silver and copper core",
-        "High-dielectric casing, designed as an orgone accumulator",
+        "High-dielectric insulating casing",
         "Built for continuous, high-pressure systems"
       ],
       "specs": [
@@ -804,7 +824,7 @@
       "sections": [
         {
           "h": "Where water works hardest",
-          "p": "The Max Flow's larger bore handles far higher volumes without losing the precision of the vortex. It's designed for irrigation networks, greenhouses and aquaculture, large commercial buildings, architectural water features, private estates and large construction projects."
+          "p": "The Max Flow's larger bore carries far higher volumes through the same vortex form. The maker designs it for irrigation networks, greenhouses and aquaculture, large commercial buildings, architectural water features and private estates. Ask a licensed plumber or irrigation specialist before fitting it to any system."
         }
       ],
       "story": "vortex",
@@ -839,17 +859,19 @@
           "h": 667,
           "bg": "#c6c6c1"
         }
-      ]
+      ],
+      "price_aud": 3233,
+      "available": true
     },
     {
       "slug": "sacred-geometry-pendant",
       "handle": "bio-arc-jewelry",
       "name": "Bio Arc Sacred Geometry Pendant",
       "category": "wear",
-      "price": 263,
+      "price": 261,
       "badge": "First edition · Limited",
       "featured": true,
-      "tagline": "Wear the architecture of life.",
+      "tagline": "Wear the proportion of growth.",
       "summary": "A pendant in sterling silver with gold plating, lost-wax cast by hand one at a time, with proportions drawn from the golden ratio and phi harmonics.",
       "highlights": [
         "Sterling silver with gold plating",
@@ -877,16 +899,16 @@
       ],
       "sections": [
         {
-          "h": "Jewellery as instrument",
-          "p": "In ancient Egypt, Vedic India and the great temple-building cultures, jewellery was never mere decoration. Proportion and material were chosen to align the wearer with the forces of nature. Bio Arc Jewelry carries that tradition forward."
+          "h": "Jewellery as meaning",
+          "p": "In ancient Egypt, Vedic India and the great temple-building cultures, jewellery was rarely mere decoration. Proportion and material carried meaning. Bio Arc's pendant carries that tradition forward, designed to remind the wearer of the geometry of the living world."
         },
         {
           "h": "Material & craft",
-          "p": "Each pendant is made by lost-wax casting, a method thousands of years old that captures refined detail. In the maker's words, the metals are chosen with intent: silver for conductivity and lunar resonance, and gold for solar energy and coherence."
+          "p": "Each pendant is made by lost-wax casting, a method thousands of years old that captures fine detail. The maker chose the metals with symbolism in mind: silver, long linked with the moon, and gold, long linked with the sun."
         },
         {
-          "h": "BioArchitecture, at the scale of the body",
-          "p": "Bio Arc applies BioArchitecture, the study of how form, material and proportion affect living systems, to everything it makes. Its discs work at the scale of a room and its water tools at the scale of a pipe. This pendant works at the most intimate scale: you."
+          "h": "Biogeometry, at the scale of the body",
+          "p": "Bio Arc applies one idea to everything it makes: that form, material and proportion shape how a space, or an object, feels. Its discs work at the scale of a room and its water pieces at the scale of a pipe. This pendant works at the most personal scale: you."
         }
       ],
       "images": [
@@ -920,21 +942,23 @@
           "h": 788,
           "bg": "#f3f2ee"
         }
-      ]
+      ],
+      "price_aud": 404,
+      "available": true
     },
     {
       "slug": "aetheric-portal-card",
       "handle": "aetheric-portal-card-55x90mm-passive-emf-harmonization",
       "name": "Ætheric Portal Card",
       "category": "wear",
-      "price": 56,
+      "price": 55,
       "badge": "Wallet-sized",
       "featured": true,
       "tagline": "The golden ratio, carried as a card.",
       "summary": "Gold-plated rings nested in golden-ratio rhythm, sealed into a 55 × 90 mm card that slips in beside the ones already in your wallet.",
       "highlights": [
         "AetherWave geometry: each ring one golden measure from the next",
-        "Self-resonant rings after Lakhovsky's 1930s oscillator",
+        "Nested rings inspired by Lakhovsky's 1930s oscillator",
         "Ring array proportioned to the Royal Cubit",
         "55 × 90 mm, credit-card format"
       ],
@@ -958,22 +982,22 @@
       ],
       "sections": [
         {
-          "h": "Form, not a wall",
-          "p": "Most products made for the modern electromagnetic environment promise to block. The Ætheric Portal works through form instead. Each ring stands one golden measure from the next, like the equiangular spiral of a shell or seed-head, and a golden ellipse closes each one into its own self-resonant loop, in the manner of the oscillator rings Georges Lakhovsky built in the 1930s."
+          "h": "Geometry you can carry",
+          "p": "The Ætheric Portal is a golden-ratio figure in your pocket. Each ring stands one golden measure from the next, like the equiangular spiral of a seed-head, and a golden ellipse closes each one into its own loop, after the nested rings Georges Lakhovsky built in the 1930s. It doesn't block, shield or filter anything: it's a design to carry and contemplate."
         },
         {
           "h": "One proportion, end to end",
-          "p": "The whole array is tuned to the Royal Cubit, the ancient Earth measure that Eric Dollard's antenna work carried into golden-ratio form. A single proportion governs the figure, from the widest ring to the ellipse at its heart."
+          "p": "The whole array is drawn to the Royal Cubit, the ancient Egyptian unit of length, which Eric Dollard's work set in golden-ratio form. A single proportion governs the figure, from the widest ring to the ellipse at its heart."
         },
         {
           "h": "波紋 · Hamon",
-          "p": "Hamon is the old Japanese word for the ripples a presence sends across still water. Carry the card close, or set it beside your glass of water, where the proportion meets the medium that carries it best."
+          "p": "Hamon is the old Japanese word for the ripples a presence sends across still water. Carry the card close, or set it beside your glass of water, as a small reminder of the proportion behind it."
         }
       ],
       "uses": [
         "In a wallet, purse or phone case",
         "Beside a glass or carafe of water",
-        "On a desk near your devices"
+        "On a desk or altar as a focus for reflection"
       ],
       "images": [
         {
@@ -1006,7 +1030,9 @@
           "h": 788,
           "bg": "#fefefe"
         }
-      ]
+      ],
+      "price_aud": 85,
+      "available": true
     }
   ]
 }
