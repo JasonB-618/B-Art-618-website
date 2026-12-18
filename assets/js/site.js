@@ -1,4 +1,4 @@
-/* B-Art 618 · site behaviour (no dependencies) */
+/* B-Art618 · site behaviour (no dependencies) */
 (function () {
   'use strict';
   var doc = document.documentElement;

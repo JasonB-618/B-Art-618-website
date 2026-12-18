@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractals and 618: self-similarity and the golden ratio · B-Art618</title>
+<meta name="description" content="What fractals are, how the golden ratio acts as a scaling factor in golden spirals and Fibonacci growth, and which natural fractals use other ratios.">
+
+<link rel="canonical" href="https://www.b-art618.com/golden-ratio/fractals/">
+<meta name="theme-color" content="#0a0910">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="B-Art618">
+<meta property="og:title" content="Fractals and 618: self-similarity and the golden ratio · B-Art618">
+<meta property="og:description" content="What fractals are, how the golden ratio acts as a scaling factor in golden spirals and Fibonacci growth, and which natural fractals use other ratios.">
+<meta property="og:url" content="https://www.b-art618.com/golden-ratio/fractals/">
+<meta property="og:image" content="https://www.b-art618.com/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/cormorant-garamond-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/inter-normal-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Fractals and 618: self-similarity and the golden ratio", "description": "What fractals are, how the golden ratio acts as a scaling factor in golden spirals and Fibonacci growth, and which natural fractals use other ratios.", "author": {"@type": "Organization", "name": "B-Art618"}, "publisher": {"@type": "Organization", "name": "B-Art618"}, "mainEntityOfPage": "https://www.b-art618.com/golden-ratio/fractals/", "dateModified": "2026-12-18"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.b-art618.com/"}, {"@type": "ListItem", "position": 2, "name": "The golden ratio", "item": "https://www.b-art618.com/golden-ratio/"}, {"@type": "ListItem", "position": 3, "name": "Fractals"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" data-header>
+  <div class="announce"><p><span>Biomimicry · biogeometry · sacred geometry</span><i>·</i><span>Curated from <strong>Bio Arc Energetics</strong></span><i>·</i><span>Prices in A$</span></p></div>
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="../../" aria-label="B-Art618 home"><svg class="mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M 18.58 20.70 L 18.49 20.68 L 18.41 20.65 L 18.32 20.61 L 18.24 20.57 L 18.15 20.52 L 18.07 20.47 L 18.00 20.40 L 17.92 20.34 L 17.85 20.26 L 17.79 20.19 L 17.73 20.10 L 17.67 20.01 L 17.62 19.92 L 17.58 19.82 L 17.54 19.72 L 17.51 19.61 L 17.49 19.51 L 17.48 19.39 L 17.47 19.28 L 17.47 19.17 L 17.47 19.05 L 17.49 18.93 L 17.51 18.82 L 17.55 18.70 L 17.59 18.58 L 17.64 18.47 L 17.69 18.36 L 17.76 18.25 L 17.83 18.15 L 17.92 18.05 L 18.01 17.95 L 18.10 17.86 L 18.21 17.78 L 18.32 17.70 L 18.44 17.63 L 18.56 17.56 L 18.69 17.51 L 18.83 17.46 L 18.97 17.42 L 19.11 17.39 L 19.26 17.38 L 19.41 17.37 L 19.56 17.37 L 19.71 17.38 L 19.86 17.40 L 20.02 17.44 L 20.17 17.48 L 20.32 17.54 L 20.47 17.60 L 20.62 17.68 L 20.76 17.77 L 20.89 17.87 L 21.03 17.98 L 21.15 18.10 L 21.27 18.23 L 21.38 18.37 L 21.48 18.52 L 21.57 18.67 L 21.65 18.84 L 21.72 19.01 L 21.78 19.19 L 21.83 19.37 L 21.87 19.56 L 21.89 19.76 L 21.90 19.95 L 21.90 20.15 L 21.88 20.35 L 21.85 20.56 L 21.80 20.76 L 21.74 20.96 L 21.66 21.16 L 21.57 21.35 L 21.47 21.54 L 21.35 21.73 L 21.22 21.91 L 21.07 22.08 L 20.91 22.24 L 20.74 22.40 L 20.55 22.54 L 20.35 22.67 L 20.15 22.79 L 19.93 22.89 L 19.70 22.98 L 19.46 23.06 L 19.22 23.12 L 18.97 23.17 L 18.71 23.19 L 18.45 23.20 L 18.19 23.19 L 17.92 23.17 L 17.66 23.12 L 17.39 23.06 L 17.13 22.97 L 16.87 22.87 L 16.61 22.75 L 16.36 22.61 L 16.12 22.45 L 15.88 22.27 L 15.66 22.07 L 15.45 21.86 L 15.25 21.63 L 15.06 21.38 L 14.89 21.12 L 14.74 20.85 L 14.60 20.56 L 14.49 20.25 L 14.39 19.94 L 14.31 19.62 L 14.26 19.29 L 14.23 18.95 L 14.22 18.61 L 14.23 18.26 L 14.27 17.91 L 14.34 17.56 L 14.43 17.21 L 14.54 16.86 L 14.68 16.52 L 14.85 16.18 L 15.04 15.86 L 15.25 15.54 L 15.49 15.23 L 15.75 14.94 L 16.04 14.66 L 16.34 14.41 L 16.67 14.16 L 17.02 13.94 L 17.39 13.75 L 17.77 13.57 L 18.17 13.42 L 18.58 13.30 L 19.01 13.20 L 19.45 13.14 L 19.89 13.10 L 20.35 13.09 L 20.80 13.12 L 21.27 13.18 L 21.73 13.27 L 22.19 13.39 L 22.64 13.55 L 23.09 13.74 L 23.53 13.96 L 23.96 14.21 L 24.37 14.50 L 24.77 14.82 L 25.15 15.17 L 25.52 15.55 L 25.85 15.96 L 26.16 16.40 L 26.45 16.86 L 26.71 17.34 L 26.93 17.85 L 27.12 18.38 L 27.28 18.93 L 27.40 19.49 L 27.48 20.07 L 27.52 20.66 L 27.52 21.26 L 27.48 21.86 L 27.40 22.47 L 27.27 23.08 L 27.10 23.68 L 26.89 24.28 L 26.63 24.87 L 26.33 25.44 L 25.99 26.01 L 25.60 26.55 L 25.18 27.07 L 24.71 27.57 L 24.20 28.04 L 23.66 28.48 L 23.08 28.88 L 22.46 29.25 L 21.82 29.58 L 21.14 29.87 L 20.44 30.11 L 19.72 30.31 L 18.97 30.46 L 18.21 30.55 L 17.43 30.60 L 16.64 30.59 L 15.85 30.53 L 15.05 30.41 L 14.25 30.24 L 13.46 30.00 L 12.67 29.71 L 11.90 29.37 L 11.14 28.96 L 10.41 28.50 L 9.70 27.98 L 9.02 27.41 L 8.37 26.79 L 7.76 26.11 L 7.19 25.39 L 6.66 24.62 L 6.18 23.80 L 5.76 22.95 L 5.39 22.05 L 5.08 21.12 L 4.83 20.17 L 4.65 19.18 L 4.53 18.17 L 4.48 17.15 L 4.50 16.11 L 4.60 15.06 L 4.77 14.01 L 5.01 12.96 L 5.33 11.91 L 5.72 10.88 L 6.19 9.87 L 6.74 8.88 L 7.36 7.92 L 8.05 6.99 L 8.81 6.10 L 9.64 5.25 L 10.54 4.46 L 11.51 3.72 L 12.53 3.04 L 13.62 2.42 L 14.75 1.87 L 15.94 1.40  15.94 1.40 Q 17.58 10.81 18.04 13.47" stroke-width="1.15"/><path d="M 15.33 30.46 Q 20.51 25.87 17.84 23.15M 21.12 29.88 Q 23.12 23.88 19.77 22.96M 25.43 26.77 Q 24.27 21.13 21.20 21.93M 27.42 22.36 Q 23.93 18.42 21.86 20.45M 26.97 17.96 Q 22.42 16.44 21.72 18.99M 24.61 14.69 Q 20.32 15.56 20.93 17.90M 21.26 13.18 Q 18.27 15.83 19.81 17.39M 17.92 13.51 Q 16.76 16.97 18.70 17.51M 15.43 15.30 Q 16.10 18.56 17.87 18.10M 14.28 17.85 Q 16.30 20.13 17.49 18.95M 14.54 20.39 Q 17.17 21.27 17.57 19.80M 15.90 22.28 Q 18.38 21.78 18.03 20.43" stroke-width="0.55" opacity="0.8"/></svg><img class="wordmark-img" src="../../assets/img/brand/wordmark.webp" width="466" height="96" alt="B-Art618"></a>
+    <ul class="nav-links" id="menu">
+      <li><a href="../../golden-ratio/">Golden ratio</a></li><li><a href="../../golden-ratio/nature/">In nature</a></li><li><a href="../../sacred-geometry/">Sacred geometry</a></li><li><a href="../../biogeometry/">Biogeometry</a></li><li><a href="../../why-618/">Why 618</a></li>
+      <li><a href="../../shop/">Shop all</a></li>
+    </ul>
+    <a class="btn btn-gold btn-sm nav-cta" href="../../shop/">Shop now</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-menu><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="main" class="learn-page">
+  <section class="page-hero">
+    <canvas class="hero-canvas" data-phyllo data-density="0.55" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <p class="eyebrow">Layer 3 · Fractals &amp; 618</p>
+      <h1 class="display-sm">Fractals and <em class="gold-text">618</em>.</h1>
+      <p class="sub">A fractal is a pattern that repeats itself at smaller and smaller scales. When the step from one scale to the next is φ, the golden ratio becomes the rhythm of the whole shape.</p>
+    </div>
+  </section>
+  <section class="section light">
+    <div class="wrap learn-grid">
+      <article class="prose learn">
+<h2 id="self-similarity">Self-similarity</h2>
+<p>Zoom into a fern frond and each leaflet looks like a small fern. Zoom into a leaflet and its lobes look like smaller leaflets. That property, the same pattern repeating at smaller scales, is called <strong>self-similarity</strong>. The mathematician Benoît Mandelbrot named these shapes <em>fractals</em> in 1975.</p>
+<h2 id="where-sets-the-scale">Where φ sets the scale</h2>
+<p>Some self-similar shapes are scaled by the golden ratio, so each step is 0.618 times the size of the one before.</p>
+<ul><li><strong>The golden rectangle.</strong> Remove a square and the rectangle left over is the original shape, shrunk by 0.618. Repeat forever and you get a fractal staircase of squares.</li><li><strong>The golden spiral.</strong> It grows by φ every quarter turn, so any piece of it, magnified, looks exactly like the whole. That&#x27;s why a spiral has no &quot;true size&quot;.</li><li><strong>Fibonacci growth.</strong> A sunflower or a Romanesco head adds new parts at the golden angle, so its pattern at the centre is the same as its pattern at the rim, just smaller.</li><li><strong>The pentagram.</strong> Inside every pentagram is a smaller pentagon, which holds a smaller pentagram, each one 0.618² the size of the last.</li></ul>
+<figure class="fig"><svg viewBox="0 0 622 400" role="img" aria-label="A golden rectangle divided into squares, with a spiral drawn through them: each smaller rectangle is the same shape, 0.618 times the size." xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif"><rect x="20" y="20" width="582.49" height="360" fill="none" stroke="#16142a" stroke-width="2"/><g fill="none" stroke="#16142a" stroke-opacity=".35" stroke-width="1.2"><rect x="20.00" y="20.00" width="360.00" height="360.00"/><rect x="380.00" y="20.00" width="222.49" height="222.49"/><rect x="464.98" y="242.49" width="137.51" height="137.51"/><rect x="380.00" y="295.02" width="84.98" height="84.98"/><rect x="380.00" y="242.49" width="52.52" height="52.52"/><rect x="432.52" y="242.49" width="32.46" height="32.46"/><rect x="444.92" y="274.95" width="20.06" height="20.06"/><rect x="432.52" y="282.62" width="12.40" height="12.40"/><rect x="432.52" y="274.95" width="7.66" height="7.66"/><rect x="440.19" y="274.95" width="4.74" height="4.74"/></g><path d="M20.00 380.00 A360.00 360.00 0 0 1 380.00 20.00 A222.49 222.49 0 0 1 602.49 242.49 A137.51 137.51 0 0 1 464.98 380.00 A84.98 84.98 0 0 1 380.00 295.02 A52.52 52.52 0 0 1 432.52 242.49 A32.46 32.46 0 0 1 464.98 274.95 A20.06 20.06 0 0 1 444.92 295.02 A12.40 12.40 0 0 1 432.52 282.62 A7.66 7.66 0 0 1 440.19 274.95 A4.74 4.74 0 0 1 444.92 279.69" fill="none" stroke="#b08a45" stroke-width="3" stroke-linecap="round"/></svg><figcaption>A golden rectangle, divided into squares. Every leftover rectangle is the same shape, 0.618 times the size.</figcaption></figure>
+<aside class="callout callout-evidence"><p class="callout-label">Well evidenced</p><p>The golden rectangle, golden spiral and pentagram are exactly self-similar with a scale factor set by φ. This is geometry you can check with a ruler.</p></aside>
+<aside class="callout callout-often"><p class="callout-label">Often said</p><p>&quot;All of nature&#x27;s fractals are golden.&quot; Most aren&#x27;t. Coastlines, river networks, lungs, lightning and ferns are self-similar, but their scaling ratios vary from species to species and place to place. φ is one fractal rhythm among many, not the only one.</p></aside>
+<h2 id="why-it-matters-to-b-art618">Why it matters to B-Art618</h2>
+<p>Self-similarity is the idea behind the name <em>Be Art</em>: the same pattern that shapes a seed-head shapes a shell, a room and a life. Many of the pieces in the collection are drawn as nested, self-similar rings or spirals, so the proportion of the whole repeats in every part.</p>
+<div class="sources"><h2 id="sources">Sources</h2>
+<ol><li>B. Mandelbrot (1982), <em>The Fractal Geometry of Nature</em>. W. H. Freeman.</li><li>R. Knott, <em>The Golden Section Ratio: Phi</em>, University of Surrey: <a href="https://r-knott.surrey.ac.uk/Fibonacci/phi.html" target="_blank" rel="noopener">r-knott.surrey.ac.uk/Fibonacci/phi.html</a></li><li>E. Azpeitia et al. (2021), &quot;Cauliflower fractal forms arise from perturbations of floral gene networks&quot;, <em>Science</em> 373: 192–197. <a href="https://doi.org/10.1126/science.abg5999" target="_blank" rel="noopener">doi:10.1126/science.abg5999</a></li><li>Jain 108, φ and self-similar pattern: <a href="https://jain108.com" target="_blank" rel="noopener">jain108.com</a></li></ol>
+</div>
+      </article>
+      <aside class="learn-aside"><nav class="tunnel-rail" aria-label="Golden ratio journey"><p class="rail-title">The journey</p><ol><li><a href="../../golden-ratio/"><span>01</span>Golden ratio</a></li><li><a href="../../golden-ratio/nature/"><span>02</span>In nature</a></li><li><a href="../../golden-ratio/fractals/" aria-current="page"><span>03</span>Fractals</a></li><li><a href="../../golden-ratio/art-and-architecture/"><span>04</span>Art &amp; architecture</a></li><li><a href="../../golden-ratio/beauty/"><span>05</span>Beauty</a></li><li><a href="../../sacred-geometry/"><span>06</span>Sacred geometry</a></li><li><a href="../../biogeometry/"><span>07</span>Biogeometry</a></li><li><a href="../../shop/"><span>08</span>Shop</a></li></ol><p class="rail-why"><a href="../../why-618/">Why 618?</a></p></nav></aside>
+    </div>
+  </section>
+  <section class="section dark next-layer">
+    <div class="wrap narrow center">
+      <p class="eyebrow">Next layer · 04</p>
+      <h2 class="h2">The golden ratio in <em class="gold-text">art &amp; architecture</em>.</h2>
+      <p class="sub">Some of the world&#x27;s great artists and architects worked with φ on purpose. Many famous &quot;golden&quot; buildings and paintings, though, were measured that way long after they were made.</p>
+      <a class="btn btn-gold" href="../../golden-ratio/art-and-architecture/">Go deeper <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </section>
+  <section class="section light related">
+    <div class="wrap">
+      <div class="section-head split reveal"><div><p class="eyebrow">In the collection</p><h2 class="h2">Pieces inspired by <em>fractals</em></h2></div><a class="link-arrow" href="../../shop/">All pieces <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="grid "><a class="card reveal" href="../../products/spiral-fractal-antenna/" data-cat="space" data-price="174" data-order="0">
+  <div class="card-media" style="--bg:#000000">
+    <img src="../../assets/img/products/spiral-fractal-antenna/01-sq.webp" alt="Spiral Fractal Antenna, 2-Pack" loading="lazy" decoding="async" width="720" height="720">
+    <img class="card-alt" src="../../assets/img/products/spiral-fractal-antenna/02-sq.webp" alt="" loading="lazy" decoding="async" width="720" height="720">
+    <span class="badge">Pack of 2</span>
+  </div>
+  <div class="card-body">
+    <span class="card-cat">Space</span>
+    <h3 class="card-title">Spiral Fractal Antenna, 2-Pack</h3>
+    <p class="card-tag">The spiral is nature&#x27;s oldest pattern.</p>
+    <div class="card-foot"><span class="price">A$174</span><span class="card-go">View <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+  </div>
+</a><a class="card reveal" href="../../products/aetheric-portal-card/" data-cat="wear" data-price="85" data-order="1">
+  <div class="card-media" style="--bg:#fefefe">
+    <img src="../../assets/img/products/aetheric-portal-card/01-sq.webp" alt="Ætheric Portal Card" loading="lazy" decoding="async" width="720" height="720">
+    <img class="card-alt" src="../../assets/img/products/aetheric-portal-card/02-sq.webp" alt="" loading="lazy" decoding="async" width="720" height="720">
+    <span class="badge">Wallet-sized</span>
+  </div>
+  <div class="card-body">
+    <span class="card-cat">Wear &amp; Carry</span>
+    <h3 class="card-title">Ætheric Portal Card</h3>
+    <p class="card-tag">The golden ratio, carried as a card.</p>
+    <div class="card-foot"><span class="price">A$85</span><span class="card-go">View <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+  </div>
+</a><a class="card reveal" href="../../products/harmonizer-stickers/" data-cat="space" data-price="188" data-order="2">
+  <div class="card-media" style="--bg:#0d0c0a">
+    <img src="../../assets/img/products/harmonizer-stickers/01-sq.webp" alt="Bio Arc Harmonizer Stickers, 4-Pack" loading="lazy" decoding="async" width="720" height="720">
+    <img class="card-alt" src="../../assets/img/products/harmonizer-stickers/02-sq.webp" alt="" loading="lazy" decoding="async" width="720" height="720">
+    <span class="badge">Pack of 4</span>
+  </div>
+  <div class="card-body">
+    <span class="card-cat">Space</span>
+    <h3 class="card-title">Bio Arc Harmonizer Stickers, 4-Pack</h3>
+    <p class="card-tag">Golden-ratio geometry, precisely made, in a form you can place anywhere.</p>
+    <div class="card-foot"><span class="price">A$188</span><span class="card-go">View <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+  </div>
+</a></div>
+      <p class="fine center">Design objects inspired by natural geometry. They make no health claims. <a href="../../disclosure/">Disclosure</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="../../" aria-label="B-Art618 home"><svg class="mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M 18.58 20.70 L 18.49 20.68 L 18.41 20.65 L 18.32 20.61 L 18.24 20.57 L 18.15 20.52 L 18.07 20.47 L 18.00 20.40 L 17.92 20.34 L 17.85 20.26 L 17.79 20.19 L 17.73 20.10 L 17.67 20.01 L 17.62 19.92 L 17.58 19.82 L 17.54 19.72 L 17.51 19.61 L 17.49 19.51 L 17.48 19.39 L 17.47 19.28 L 17.47 19.17 L 17.47 19.05 L 17.49 18.93 L 17.51 18.82 L 17.55 18.70 L 17.59 18.58 L 17.64 18.47 L 17.69 18.36 L 17.76 18.25 L 17.83 18.15 L 17.92 18.05 L 18.01 17.95 L 18.10 17.86 L 18.21 17.78 L 18.32 17.70 L 18.44 17.63 L 18.56 17.56 L 18.69 17.51 L 18.83 17.46 L 18.97 17.42 L 19.11 17.39 L 19.26 17.38 L 19.41 17.37 L 19.56 17.37 L 19.71 17.38 L 19.86 17.40 L 20.02 17.44 L 20.17 17.48 L 20.32 17.54 L 20.47 17.60 L 20.62 17.68 L 20.76 17.77 L 20.89 17.87 L 21.03 17.98 L 21.15 18.10 L 21.27 18.23 L 21.38 18.37 L 21.48 18.52 L 21.57 18.67 L 21.65 18.84 L 21.72 19.01 L 21.78 19.19 L 21.83 19.37 L 21.87 19.56 L 21.89 19.76 L 21.90 19.95 L 21.90 20.15 L 21.88 20.35 L 21.85 20.56 L 21.80 20.76 L 21.74 20.96 L 21.66 21.16 L 21.57 21.35 L 21.47 21.54 L 21.35 21.73 L 21.22 21.91 L 21.07 22.08 L 20.91 22.24 L 20.74 22.40 L 20.55 22.54 L 20.35 22.67 L 20.15 22.79 L 19.93 22.89 L 19.70 22.98 L 19.46 23.06 L 19.22 23.12 L 18.97 23.17 L 18.71 23.19 L 18.45 23.20 L 18.19 23.19 L 17.92 23.17 L 17.66 23.12 L 17.39 23.06 L 17.13 22.97 L 16.87 22.87 L 16.61 22.75 L 16.36 22.61 L 16.12 22.45 L 15.88 22.27 L 15.66 22.07 L 15.45 21.86 L 15.25 21.63 L 15.06 21.38 L 14.89 21.12 L 14.74 20.85 L 14.60 20.56 L 14.49 20.25 L 14.39 19.94 L 14.31 19.62 L 14.26 19.29 L 14.23 18.95 L 14.22 18.61 L 14.23 18.26 L 14.27 17.91 L 14.34 17.56 L 14.43 17.21 L 14.54 16.86 L 14.68 16.52 L 14.85 16.18 L 15.04 15.86 L 15.25 15.54 L 15.49 15.23 L 15.75 14.94 L 16.04 14.66 L 16.34 14.41 L 16.67 14.16 L 17.02 13.94 L 17.39 13.75 L 17.77 13.57 L 18.17 13.42 L 18.58 13.30 L 19.01 13.20 L 19.45 13.14 L 19.89 13.10 L 20.35 13.09 L 20.80 13.12 L 21.27 13.18 L 21.73 13.27 L 22.19 13.39 L 22.64 13.55 L 23.09 13.74 L 23.53 13.96 L 23.96 14.21 L 24.37 14.50 L 24.77 14.82 L 25.15 15.17 L 25.52 15.55 L 25.85 15.96 L 26.16 16.40 L 26.45 16.86 L 26.71 17.34 L 26.93 17.85 L 27.12 18.38 L 27.28 18.93 L 27.40 19.49 L 27.48 20.07 L 27.52 20.66 L 27.52 21.26 L 27.48 21.86 L 27.40 22.47 L 27.27 23.08 L 27.10 23.68 L 26.89 24.28 L 26.63 24.87 L 26.33 25.44 L 25.99 26.01 L 25.60 26.55 L 25.18 27.07 L 24.71 27.57 L 24.20 28.04 L 23.66 28.48 L 23.08 28.88 L 22.46 29.25 L 21.82 29.58 L 21.14 29.87 L 20.44 30.11 L 19.72 30.31 L 18.97 30.46 L 18.21 30.55 L 17.43 30.60 L 16.64 30.59 L 15.85 30.53 L 15.05 30.41 L 14.25 30.24 L 13.46 30.00 L 12.67 29.71 L 11.90 29.37 L 11.14 28.96 L 10.41 28.50 L 9.70 27.98 L 9.02 27.41 L 8.37 26.79 L 7.76 26.11 L 7.19 25.39 L 6.66 24.62 L 6.18 23.80 L 5.76 22.95 L 5.39 22.05 L 5.08 21.12 L 4.83 20.17 L 4.65 19.18 L 4.53 18.17 L 4.48 17.15 L 4.50 16.11 L 4.60 15.06 L 4.77 14.01 L 5.01 12.96 L 5.33 11.91 L 5.72 10.88 L 6.19 9.87 L 6.74 8.88 L 7.36 7.92 L 8.05 6.99 L 8.81 6.10 L 9.64 5.25 L 10.54 4.46 L 11.51 3.72 L 12.53 3.04 L 13.62 2.42 L 14.75 1.87 L 15.94 1.40  15.94 1.40 Q 17.58 10.81 18.04 13.47" stroke-width="1.15"/><path d="M 15.33 30.46 Q 20.51 25.87 17.84 23.15M 21.12 29.88 Q 23.12 23.88 19.77 22.96M 25.43 26.77 Q 24.27 21.13 21.20 21.93M 27.42 22.36 Q 23.93 18.42 21.86 20.45M 26.97 17.96 Q 22.42 16.44 21.72 18.99M 24.61 14.69 Q 20.32 15.56 20.93 17.90M 21.26 13.18 Q 18.27 15.83 19.81 17.39M 17.92 13.51 Q 16.76 16.97 18.70 17.51M 15.43 15.30 Q 16.10 18.56 17.87 18.10M 14.28 17.85 Q 16.30 20.13 17.49 18.95M 14.54 20.39 Q 17.17 21.27 17.57 19.80M 15.90 22.28 Q 18.38 21.78 18.03 20.43" stroke-width="0.55" opacity="0.8"/></svg><img class="wordmark-img" src="../../assets/img/brand/wordmark.webp" width="466" height="96" alt="B-Art618"></a>
+      <p><em>Be Art.</em> We are the art. B-Art618 curates biomimicry, biogeometry and sacred-geometry artefacts: tools for living in natural harmony.</p>
+      <div class="footer-social"></div>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <ul><li><a href="../../shop/">All pieces</a></li><li><a href="../../shop/#space">Space</a></li><li><a href="../../shop/#water">Water</a></li><li><a href="../../shop/#light">Light</a></li><li><a href="../../shop/#wear">Wear & Carry</a></li></ul>
+    </div>
+    <div>
+      <h4>Learn</h4>
+      <ul><li><a href="../../golden-ratio/">Golden ratio</a></li><li><a href="../../golden-ratio/nature/">In nature</a></li><li><a href="../../golden-ratio/fractals/">Fractals</a></li><li><a href="../../golden-ratio/art-and-architecture/">Art &amp; architecture</a></li><li><a href="../../golden-ratio/beauty/">Beauty</a></li><li><a href="../../sacred-geometry/">Sacred geometry</a></li><li><a href="../../biogeometry/">Biogeometry</a></li></ul>
+    </div>
+    <div>
+      <h4>B-Art618</h4>
+      <ul>
+        <li><a href="../../why-618/">Why 618</a></li>
+        <li><a href="../../#how-it-works">How buying works</a></li>
+        <li><a href="../../disclosure/">Disclosure &amp; wellness note</a></li>
+        <li><a href="https://bioenergetics.co/pages/contact" target="_blank" rel="noopener">Product questions (maker)</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p><strong>Affiliate disclosure:</strong> B-Art618 is an independent affiliate of Bio Arc Energetics. When you buy through links on this site you check out on the maker's store, and B-Art618 may earn a commission at no extra cost to you. Orders, shipping and returns are handled by Bio Arc Energetics.</p>
+    <p>Products are offered as design objects, inspired by natural geometry. They are not medical devices, make no health claims and are not intended to diagnose, treat, cure or prevent any disease. Descriptions reflect the maker's design intent. Prices are the maker's Australian-dollar prices; the final price, GST and delivery are confirmed at the maker's checkout.</p>
+    <p class="copy">© 2026 B-Art618 · B-Art618.com</p>
+  </div>
+</footer>
+<script src="../../assets/js/site.js" defer></script>
+</body>
+</html>
