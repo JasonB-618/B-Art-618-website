@@ -16,6 +16,8 @@ visitor to the maker's own store, where they check out.
 | `shop/` | The full collection with filters and sorting (generated) |
 | `products/<slug>/` | One page per product (generated) |
 | `disclosure/` | Affiliate disclosure and wellness note (generated) |
+| `stories/dan-winter/` | Dan Winter's energetics told as nine illustrated stories (hand-written page, linked from the menu as **Stories**) |
+| `knowledge/` | The project's knowledge base; see `CLAUDE.md` |
 | `assets/css/site.css` | All styles |
 | `assets/js/site.js` | Hero animation, scroll reveals, shop filters, product gallery |
 | `assets/img/products/` | Optimised product images (WebP, 3 sizes each) |

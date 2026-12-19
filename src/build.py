@@ -190,6 +190,7 @@ def header(root, active="", solid=False):
       {link("shop/", "Shop all", "shop")}
       {cats}
       {link("#why-618", "Why 618", "why")}
+      {link("stories/dan-winter/", "Stories", "stories")}
     </ul>
     <a class="btn btn-gold btn-sm nav-cta" href="{root}shop/">Shop now</a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-menu><span></span><span></span></button>
@@ -219,6 +220,7 @@ def footer(root):
       <h4>B-Art 618</h4>
       <ul>
         <li><a href="{root}#why-618">Why 618</a></li>
+        <li><a href="{root}stories/dan-winter/">Stories: Dan Winter's energetics</a></li>
         <li><a href="{root}#how-it-works">How buying works</a></li>
         <li><a href="{root}disclosure/">Disclosure &amp; wellness note</a></li>
         <li><a href="{E(CFG['maker']['url'])}/pages/contact" target="_blank" rel="noopener">Product questions (maker)</a></li>
@@ -705,7 +707,7 @@ def build_404():
 
 def build_meta_files():
     today = datetime.date.today().isoformat()
-    urls = ["", "shop/", "disclosure/"] + [f"products/{p['slug']}/" for p in PRODUCTS]
+    urls = ["", "shop/", "disclosure/", "stories/dan-winter/"] + [f"products/{p['slug']}/" for p in PRODUCTS]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"  <url><loc>{BASE}/{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n"
     write("sitemap.xml", sm)
