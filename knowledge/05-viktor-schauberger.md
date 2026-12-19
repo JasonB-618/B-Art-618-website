@@ -2,41 +2,46 @@
 
 ## The man
 
-**Viktor Schauberger** (30 June 1885, Holzschlag, Upper Austria – 25 September 1958,
-Linz) came from a long line of forest wardens. He chose forestry school over university so
-that formal training would not dull what he could see for himself, and spent his early
-working life in untouched forest, first in the hunting grounds of Prince Adolf zu
-Schaumburg-Lippe at Steyrling. There, watching water and the creatures in it for years, he
-learned what he called nature's own way of moving. His guiding principle became
-**"comprehend and copy nature"** (*die Natur kapieren und kopieren*).
+**Viktor Schauberger** (30 June 1885, Holzschlag, Mühlviertel, Upper Austria – 25 September
+1958, Linz) came from a long line of forest wardens. He chose forestry school over
+university so that formal training would not dull what he could see for himself, and spent
+his early working life in untouched forest. There, watching water and the creatures in it for
+years, he learned what he called nature's own way of moving. His guiding principle:
+**comprehend and copy nature** (*die Natur kapieren und kopieren*).
+
+> "Even in earliest youth my fondest desire was to understand Nature, and thus to come closer
+> to the truth; a truth that I was unable to discover either at school or in church."
 
 ## The stories
 
-**The trout that stands still.** A trout can hold its place motionless in a racing
-mountain stream, and when alarmed it shoots *upstream*. Schauberger saw that the fish is
-not fighting the water: it rides the inward, cooling vortex currents the stream creates
-and that flow past its gills and body. Water in natural motion produces a counter-current
-of energy, and the trout lives inside it.
+**The trout that stands still.** A trout can hold its place motionless in a racing mountain
+stream, and when alarmed it shoots *upstream*. It is not fighting the water: it rides the
+inward, cooling vortex currents that the stream creates. In his own words, years of watching
+"the almost motionless stationary trout in rushing mountain streams" led him to "the best and
+cheapest source of mechanical power": the suction or **trout turbine**.
 
-**The moonlit waterfall.** One cold early-spring night, waiting by a waterfall for a
-poacher, he watched a trout rise into the falling water and spin inside a conical jet of
-light and motion, then glide up the fall itself. The energy that carried it was in the
-water's spiralling, cooling motion.
+**The moonlit waterfall.** One cold early-spring night, waiting by a waterfall for a poacher,
+he watched a trout rise into the falling water and spin inside a conical jet of light and
+motion, then glide up the fall itself. The energy that carried it was in the water's
+spiralling, cooling motion.
 
-**The dancing stones.** On a cold moonlit winter night he saw egg-shaped stones in a pool
-lift and float to the surface while angular stones stayed on the bottom. Shape and
-temperature together had freed the egg-shaped stones from their weight.
+**The dancing stones.** On a cold moonlit winter night he saw egg-shaped stones in a pool lift
+and float to the surface while angular stones stayed on the bottom. Shape and temperature
+together freed them from their weight. Such egg-shaped stones, he wrote, are highly
+metalliferous and "emit a golden yellow glow even when rubbed together under water: the
+legendary Rhinegold".
 
-**The log flumes.** In the 1920s the timber trade could not bring heavy beech and fir
-down from remote valleys. Schauberger built flumes that curved like a natural stream and
-fed them with cold spring water. The water moved the logs down in a coiling, centring
-motion, at night and in the cold it carried logs heavier than water, and his flumes
-moved timber at a fraction of the usual cost. Experts called it impossible until they saw
-it work.
+**The log flumes.** He noticed that streams carry more on cold, clear nights, above all at
+full moon. From 1922 he built timber flumes that curved like a natural stream and were fed
+with cold water at just the right points. They carried logs heavier than water down the centre
+of the channel and cut logging costs to **one tenth**. He built them at Steyrling, at Neuberg
+an der Mürz "and 14 other installations around Europe", including in Yugoslavia and Bulgaria.
+A 1930 film, *Tragendes Wasser* (*Carrying Water*), recorded the Neuberg flume.
 
 ## The core teachings
 
-**Two forms of motion.**
+**Two forms of motion.** Schauberger called them explosion and **implosion** (in his own
+term, *expansion and impansion*).
 
 | Explosion (centrifugal) | Implosion (centripetal) |
 | --- | --- |
@@ -45,74 +50,116 @@ it work.
 | The motion of decay | The motion of life and growth |
 | What our technology uses | What nature uses to create |
 
-Schauberger said modern technology moves the wrong way: it burns and explodes, heats and
-disperses, and so it exhausts the Earth. Nature creates by **implosion**: an inward,
-spiralling, cooling motion that concentrates energy. Implosion, he said, is not an
-invention but the rediscovery of ancient knowledge.
+> "Implosion is no invention in the conventional sense, but rather the renaissance of ancient
+> knowledge, lost over the course of time."
 
-**The vortex.** The basic creative motion is the spiralling vortex, the cycloid space
-curve: water drawn inward and downward in a tightening spiral, accelerating as it narrows.
-Rivers, tornadoes, galaxies, plant growth and the flow of blood all follow it.
+> "Whoever accelerates the media of earth, water and air centrifugally perishes
+> unconditionally."
 
-**Water is alive.** Water is the blood of the Earth. It is born in the cool, dark earth,
-matures there, and rises in springs. Living water is cool, dense with energy and full of
-minerals; dead water is warm, straight-flowing, exposed to sun, pushed through straight
-pipes.
+**The cycloid space curve.** Nature's creative motion is a spiralling, in-winding vortex:
+the **cycloid-space-curve motion**. Water drawn inward and downward in a tightening spiral
+accelerates as it narrows and generates energy by **cold oxidation** instead of combustion.
+Rivers, tornadoes, plant growth and the flow of blood all follow it.
 
-**The +4 °C point.** Water is densest and most alive at +4 °C, its anomaly point. A
-**negative temperature gradient** (water cooling toward +4 °C) builds energy and carrying
-power; a **positive gradient** (water warming) weakens it. This is why mountain springs
-heal, why shaded rivers carry their sediment, and why cold flumes carried heavy logs.
+**The anomaly point.** Every form of life is a question of "the minutest, but extremely
+precisely graduated differences" in temperature. Water's anomaly point, **+4 °C**, where it
+is densest, is the **zero point** "in which all life arises". A **negative temperature
+gradient** (water cooling toward +4 °C) builds energy and carrying power; a **positive
+gradient** (water warming) weakens it. "Every life-form has its own individual anomaly point
+of health."
 
-**Rivers and forests.** Straightening rivers and lining them with stone forces water into
-an unnatural motion; it heats, loses carrying power, drops its silt and floods. Rivers
-should be guided back into their meanders and their central vortex. The forest is the
-mother of water: shade keeps the ground cool and the springs flowing. When the forest is
-cut, the springs die and the water dies with them.
+**Water is alive.** Water is the blood of the Earth, "that accompanies us steadfastly from the
+cradle to the grave". It is born in the cool, dark earth, matures there and rises in springs.
 
-**Egg-shaped vessels.** The egg is nature's form for life. Water stored in egg-shaped
-vessels of natural material, kept cool and dark and set in gentle vortex motion, matures
-and stays living.
+> "More energy is encapsulated in every drop of good spring water than an average-sized power
+> station is presently able to produce."
 
-**Copper, not iron.** Iron ploughs disturb the soil's subtle energies and help dry it
-out. Copper ploughs and tools keep the soil moist and fertile; in trials after the war
-farmers using copper-coated ploughs reported higher yields.
+**Rivers and forests.** Straightening rivers and lining them with stone forces water into an
+unnatural motion; it heats, loses its carrying power, drops its silt and floods. Rivers should
+be guided back into their meanders and their central vortex. The forest is the habitat of
+water: when the forest is cut, the springs dry up.
 
-**Biotechnical machines.** He built implosion turbines (the "trout turbine"), water
-ennobling devices, the Klimator, and the **Repulsine**, an implosion machine whose
-inward-spiralling air produced lift. During the war he was forced to continue this work
-under the SS.
+> "Every economic death of a people is always preceded by the death of its forests."
 
-**Think one octave higher.** Only by understanding a higher order of motion, he said,
-will we understand how implosion energy works.
+**A science of forms.** Schauberger rejected mechanical thinking in favour of nature's shapes.
+The propeller, he pointed out, copies the maple seed, which is a *brake*: "No bird has such a
+whirling thing on its head, nor a fish on its tail."
 
-## Timeline
+> "We need no science of formulae, but a science of forms."
+
+**Egg-shaped vessels.** The egg is nature's form for life. Water stored in egg-shaped vessels
+of natural material, kept cool and dark and set in gentle vortex motion, matures and stays
+living.
+
+**Copper, not iron.** Iron ploughs disturb the soil's subtle energies and help dry it out.
+From 1948 he worked with the Rosenberger company in Salzburg on copper ploughs (the "Golden
+Plough"), patented an "apparatus for soil cultivation made of copper" in 1950, and the
+agricultural research institute in Linz tested them.
+
+**Magnetism and electricity.** Magnetism is the function of *levitism* (the lifting,
+in-winding force); electricity is the function of *gravitism*. Implosion is the inward
+spiralling that produces levity.
+
+**Think one octave higher.** "You must learn to think one octave higher. Only then will you
+learn how implosion energy works." His advice to inventors: "do the opposite to whatever
+technology does today. Then you will always be on the right track."
+
+## Timeline (from the Schauberger family archive)
 
 | Year | Event |
 | --- | --- |
 | 1885 | Born 30 June in Holzschlag, Upper Austria |
-| 1910s–20s | Forest warden at Steyrling; the trout, the dancing stones, the waterfall |
-| 1920s | Log flumes for Schaumburg-Lippe, then for the Austrian state |
-| 1933 | *Unsere sinnlose Arbeit – die Quelle der Weltkrise* (*Our Senseless Toil*) |
-| 1934 | Meets Hitler, who listens but nothing comes of it |
-| 1940s | Forced to continue implosion work (Repulsine) under the SS in Vienna |
-| Post-war | Copper plough trials; articles in *Implosion* magazine and *Mensch und Technik* |
-| 1958 | Taken to Texas with his son Walter by Karl Gerchsheimer and Robert Donner to develop implosion technology; made to leave all papers, models and rights behind |
+| 1914 | Son Walter born; Viktor called up for the First World War |
+| 1919–24 | Forest warden, then head warden at Brunnenthal/Steyrling for Prince Adolf zu Schaumburg-Lippe |
+| 1922 | First log flume at Steyrling; logging costs cut to one tenth; promoted to *Wildmeister* |
+| 1924 | Imperial adviser on timber flotation |
+| 1926 | Flume at Neuberg an der Mürz; first patents |
+| 1928 | Further flumes in Austria, Yugoslavia and Bulgaria |
+| 1930 | Film *Tragendes Wasser* about the Neuberg flume |
+| 1931 | Experiments drawing electricity directly from water (Kelvin generator) |
+| 1933 | *Unsere sinnlose Arbeit* (*Our Senseless Toil*), his first and only book |
+| 1934 | Meets Hitler to discuss agriculture, forestry and water; refuses to work for the Reich |
+| 1935 | Patents for an air turbine and for lifting liquids and gases |
+| 1937 | A "warmth-cold machine" built for Siemens melts in an unauthorised test |
+| 1938 | Walter repeats the falling-water experiment: up to 20,000 volts |
+| 1940 | Builds the **Repulsine** in Vienna |
+| 1941 | Confined to a mental hospital through an intrigue; watched by the SS; works with Messerschmitt on engine cooling |
+| 1944 | Repulsine and Repulsator developed at the Rosenhügel technical college, Vienna |
+| 1945 | Moves to Leonstein, works on the Klimator; American forces confiscate his devices |
+| 1948–50 | Copper ploughs with Rosenberger; copper soil-cultivation patent |
+| 1952 | Spiral-pipe tests at the Stuttgart technical college confirm shape and material change friction |
+| 1954 | The suction spiral and the Home Power Generator (*Heimkraftwerk*) |
+| 1955 | Leopold Brandstätter publishes *Implosion statt Explosion* |
+| 1957 | Works with Swarovski on more home power generators |
+| 1958 | Taken to Texas with Walter by an American consortium (Karl Gerchsheimer, Robert Donner); forced to sign that all further implosion research belongs to the Americans; all papers, models and equipment left behind |
 | 1958 | Dies in Linz on 25 September, five days after returning home |
 
-His son **Walter Schauberger** (1914–1994) carried the work into physics with the
-hyperbolic cone and founded the **Pythagoras Kepler School** (PKS). His grandson **Jörg
-Schauberger** keeps the family archive at PKS (pks.or.at).
+> "If I am a fool then it is no misfortune ... But what if I am not a fool, and that science
+> itself has erred? Then the tragedy is incalculable!"
+
+## Walter Schauberger and the PKS
+
+**Walter Schauberger** (1914–1994) graduated in mechanical and electrical engineering in
+Breslau, lost a leg in 1939, and after the war carried his father's work into physics:
+the hyperbolic cone and the **Pythagoras Kepler System**. He founded the **Grüne Front**
+("Green Front"), Austria's first environmental organisation ("Make the Earth fertile
+again"), worked with Richard St. Barbe-Baker of the Men of the Trees, and co-patented copper
+farm tools with Daniel Swarovski. The family association **PKS** (Pythagoras Kepler School,
+Bad Ischl; pks.or.at) keeps the archive today, led by Viktor's grandson Jörg Schauberger.
 
 ## Writings and books
 
-- Viktor Schauberger, *Unsere sinnlose Arbeit* (1933; reissued 2001, ed. Jörg Schauberger)
-- Articles in *Implosion* magazine and *Mensch und Technik*
-- The **Eco-Technology series**, his writings translated and edited by Callum Coats:
+- Viktor Schauberger, *Unsere sinnlose Arbeit: die Quelle der Weltkrise* (1933; reissued
+  2001, ed. Jörg Schauberger)
+- Articles in *Implosion* magazine (published by Aloys Kokaly, supported by the family) and
+  *Mensch und Technik*; letters, including to Werner Zimmermann (1936) and Hermann Jaeger (1957)
+- Leopold Brandstätter, *Implosion statt Explosion* (1955)
+- The **Eco-Technology series**, Schauberger's writings translated and edited by Callum Coats:
   1. *The Water Wizard* (1997)
   2. *Nature as Teacher* (1998)
   3. *The Fertile Earth* (2000)
-  4. *Energy Evolution* (2000)
+  4. *Energy Evolution* (2000): his texts on new forms of temperature, motion and energy,
+     the suction (trout) turbine, the Repulsine, magnetism and electricism
 - Callum Coats, *Living Energies* (1996)
 - Olof Alexandersson, *Living Water*
 - Alick Bartholomew, *Hidden Nature: The Startling Insights of Viktor Schauberger* (2003)
@@ -122,14 +169,14 @@ Schauberger** keeps the family archive at PKS (pks.or.at).
 
 | Film | Details | What it covers |
 | --- | --- | --- |
-| *Viktor Schauberger: Comprehend and Copy Nature* (*Die Natur kapieren und kopieren*) | Franz Fitzke, 2008, ~76 min; released free on YouTube by wocomoDOCS | His life told in order; "comprehend and copy"; drinking water and pipes; river regulation; vortex power generation; the US trip where he lost the rights to his inventions; present-day research and applications |
-| *Nature Was My Teacher: The Vision of Viktor Schauberger* | Tom Brown | His vision and life's work, nature as teacher |
+| *Viktor Schauberger: Comprehend and Copy Nature* (*Die Natur kapieren und kopieren*) | Franz Fitzke, 2008, 1 h 15 min; official upload by wocomoDOCS: youtube.com/watch?v=yXPrLGUGZsw | His life in order; "comprehend and copy"; drinking water and pipes; river regulation; vortex power; the US trip; present-day research |
+| *Schauberger's Legacy: The Water Technology Revolution Powered by Vortex Force* | 2025 English version of the 2024 German film *Schauberger's Legacy: New Impulses for Nature and Technology*, released with the PKS; 1 h 40 min: youtube.com/watch?v=N_58gtKlfsI | Viktor and Walter's work; nature operating by vortex and implosion, opposite to centrifugal technology; the engineers and thinkers applying vortex power today |
+| *Nature Was My Teacher: The Vision of Viktor Schauberger* | Tom Brown, about 40 min: youtube.com/watch?v=Yaiqh1GwvRo | His vision and life's work, nature as teacher |
 | *The Extraordinary Nature of Water* | Callum Coats, 2000 | Water's living properties, as Schauberger taught them |
-| New PKS documentary (English version) | Released by the Schauberger family trust, November 2025 | The family's own account of Viktor's and Walter's work |
 
 ## For this project
 
-The BioVortexer water tools on this site are vortex technology after Viktor
-Schauberger: water given back its spiral. Schauberger is the root of the implosion
-lineage that Dan Winter carries into charge, the heart and DNA
-([`06-dan-winter.md`](06-dan-winter.md)).
+The BioVortexer water tools on this site are vortex technology after Viktor Schauberger:
+water given back its spiral. Schauberger is the root of the implosion lineage: Dan Winter names
+him, with Einstein, as one of those who sought the secret of "perfect collapse", and carries
+implosion into charge, the heart and DNA ([`06-dan-winter.md`](06-dan-winter.md)).

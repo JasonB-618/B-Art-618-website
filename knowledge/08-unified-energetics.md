@@ -17,6 +17,27 @@ continue without destroying itself. Karim found it as a quality, the centring BG
 every balanced system shows. Water in a vortex, a heart in compassion and a temple in
 proportion are all doing the same thing: imploding.
 
+## Where they meet in their own words
+
+- **Winter on Schauberger.** Dan names Schauberger, with Einstein, among those who sought the
+  "perfect collapse" that sorts waves. His Imploder water and growth projects carry
+  Schauberger's living-water work into charge.
+- **Karim and Winter on the golden ratio.** Karim teaches that 1.618 was built into sacred
+  buildings to produce spiritual energy; Dan explains why: φ is the only ratio in which charge
+  can nest inward without loss.
+- **Karim and Schauberger on the centre.** BG3 is the quality at the centre of every pattern of
+  shape; Schauberger's implosion is motion toward the centre.
+
+## Negative green: one warning, two views
+
+Dan Winter warns that **negative green** is a six-sided, non-recursive field that inhibits life.
+Karim warns the same of negative green in its **vertical** form, harmful under continuous
+exposure. The two agree on the danger. Karim's BG3 uses only the **horizontal** component, and
+only as a carrier joined with the higher harmonics of gold and ultraviolet, which together form
+the centring quality. When writing for this project, present negative green as Karim does
+(vertical: harmful; horizontal within BG3: centring) and Dan's warning as the reason the
+distinction matters.
+
 ## How it joins Human Design and the Gene Keys
 
 - **The Solar Plexus mutation is a mutation toward coherence.** Human Design's third
