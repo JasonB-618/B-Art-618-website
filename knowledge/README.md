@@ -1,8 +1,10 @@
 # B-Art 618 knowledge base
 
-The worldview this project works from. The teachings of **Ra Uru Hu (Human Design)** and
-**Richard Rudd (the Gene Keys)** are this project's working framework, and everything
-here is written from inside it.
+The worldview this project works from. The teachings of **Ra Uru Hu (Human Design)**,
+**Richard Rudd (the Gene Keys)**, **Viktor Schauberger (implosion and living water)**,
+**Dan Winter (golden-ratio implosion and heart coherence)** and **Dr. Ibrahim Karim
+(BioGeometry)** are this project's working framework, and everything here is written from
+inside it.
 
 | File | What it covers |
 | --- | --- |
@@ -10,6 +12,12 @@ here is written from inside it.
 | [`02-global-cycles-and-2027.md`](02-global-cycles-and-2027.md) | The Global Cycles; the Cross of Planning (1615–2027); the Cross of the Sleeping Phoenix; the Solar Plexus mutation |
 | [`03-gene-keys.md`](03-gene-keys.md) | Richard Rudd; Shadow–Gift–Siddhi; contemplation; the Golden Path; the 22 Codon Rings; all 64 Gene Keys; the 55th Gene Key; the Future Human |
 | [`04-integration-2027.md`](04-integration-2027.md) | The two systems as one map; both Global Crosses through the Gene Keys; what "the transmutation of humanity" means; the bridge generation; how it connects to B-Art 618 |
+| [`05-viktor-schauberger.md`](05-viktor-schauberger.md) | Schauberger's life and stories; implosion vs explosion; the vortex; living water and +4 °C; rivers, forests, copper, egg-shaped vessels; writings and documentaries |
+| [`06-dan-winter.md`](06-dan-winter.md) | Dan Winter's teachings step by step: implosion, φ wave nesting, gravity, heart coherence, bliss, DNA, the Alphabet of the Heart, fractal fields; a map of his archive |
+| [`07-biogeometry-ibrahim-karim.md`](07-biogeometry-ibrahim-karim.md) | BioGeometry: the physics of quality, BG3, negative green, the tools, Hemberg and Egypt |
+| [`08-unified-energetics.md`](08-unified-energetics.md) | Motion, ratio and form as one teaching; how it joins Human Design, the Gene Keys and 2027; how it shows up at B-Art 618 |
+
+The public story page on Dan Winter's work is [`/stories/dan-winter/`](../stories/dan-winter/index.html).
 
 ## Quick glossary
 
@@ -27,6 +35,14 @@ here is written from inside it.
 - **Solar Plexus mutation:** the emotional centre becoming the third awareness, Spirit.
 - **The Rave / the Future Human:** the new human born through the mutation.
 - **Dragonfly's Dream:** the 55th Gene Key, Victimisation → Freedom → Freedom.
+- **Implosion:** inward, centripetal, cooling motion that concentrates energy (Schauberger);
+  charge compressing without loss (Winter).
+- **Perfect embedding / phase conjugation:** golden-ratio wave nesting, where every sum and
+  difference wave belongs to the same family (Winter).
+- **Heart coherence:** the heart's harmonics in a golden-ratio cascade, felt as compassion.
+- **Negative temperature gradient:** water cooling toward +4 °C and gaining energy.
+- **BG3:** the centring quality: higher harmonics of ultraviolet and gold, horizontal
+  negative green (Karim).
 
 ## Primary sources to draw on
 
@@ -35,3 +51,8 @@ here is written from inside it.
   (jovianarchive.com)
 - Richard Rudd, *The Gene Keys: Embracing Your Higher Purpose* (2009 / Watkins 2013)
 - Richard Rudd, *The Seven Sacred Seals*; Future Human teachings (genekeys.com)
+- Viktor Schauberger, *Our Senseless Toil* (1933); the Eco-Technology series translated by
+  Callum Coats; the family archive at pks.or.at
+- Dan Winter, *Alphabet of the Heart*; *Implosion: The Secret Science of Ecstasy and
+  Immortality*; *Fractal SpaceTime*; goldenmean.info
+- Dr. Ibrahim Karim, *Back to a Future for Mankind: BioGeometry* (2010); biogeometry.ca

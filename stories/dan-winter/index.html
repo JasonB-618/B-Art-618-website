@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dan Winter's energetics, told as stories · B-Art 618</title>
+<meta name="claude:search" content="A long scrolling story page that explains Dan Winter's ideas on implosion, the golden ratio, heart coherence, DNA and sacred places in nine short illustrated chapters. Readers move a slider to see why golden-ratio waves never cancel, switch a heart between stress and compassion, and watch a DNA braid and a spinning vortex respond. Dark night palette with gold drawings, like an illustrated science explainer.">
+<meta name="description" content="Dan Winter's physics of implosion, the golden ratio, heart coherence, DNA and fractal places, retold as nine illustrated stories with live drawings.">
+<link rel="canonical" href="https://www.b-art618.com/stories/dan-winter/">
+<style>
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300 700;font-display:swap;src:url(../../assets/fonts/cormorant-garamond-normal-400.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300 700;font-display:swap;src:url(../../assets/fonts/cormorant-garamond-italic-400.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(../../assets/fonts/inter-normal-var.woff2) format('woff2')}
+:root{color-scheme:dark;--bg:#0a0910;--bg2:#12101c;--bg3:#1a1729;--gold:#c9a45c;--gold2:#e6d3a3;--gold3:#9c7a3a;--cream:#f5f0e6;--text:#d8d3c6;--muted:#a39db3;--line:rgba(230,211,163,.16);--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:16.5px/1.7 var(--sans);font-weight:350;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--gold2)}
+a:hover{color:var(--cream)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--cream);margin:0;line-height:1.05}
+p{margin:0 0 1em}
+.wrap{width:min(1240px,100% - 2*clamp(16px,5vw,48px));margin-inline:auto}
+
+/* top bar */
+.top{position:absolute;inset:0 0 auto;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(16px,5vw,48px)}
+.top a{text-decoration:none;color:var(--cream);font-family:var(--serif);font-size:1.35rem}
+.top span{font-size:.85rem;color:var(--muted)}
+
+/* hero */
+.hero{position:relative;min-height:min(92vh,880px);display:grid;align-items:end;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#1d1830 0%,var(--bg) 62%)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2;padding-bottom:clamp(40px,8vh,90px)}
+.hero h1{font-size:clamp(2.6rem,7.4vw,6.4rem);max-width:12ch;letter-spacing:-.01em}
+.hero h1 em{color:var(--gold2)}
+.hero p{max-width:58ch;font-size:clamp(1rem,1.6vw,1.18rem);margin-top:1.2rem;color:var(--text)}
+.byline{font-size:.88rem;color:var(--muted);margin-top:1.4rem}
+
+/* chapter nav */
+nav.chap{background:var(--bg2);border-block:1px solid var(--line);z-index:4}
+@media(min-width:900px){nav.chap{position:sticky;top:0}}
+nav.chap .scroll{display:flex;gap:6px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+nav.chap a{flex:none;text-decoration:none;color:var(--muted);font-size:.9rem;padding:8px 14px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+nav.chap a:hover,nav.chap a.on{color:var(--cream);background:var(--bg3)}
+
+/* chapters */
+.ch{padding:clamp(64px,11vh,130px) 0;border-bottom:1px solid var(--line)}
+.ch:nth-of-type(even){background:var(--bg2)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ch:nth-of-type(even) .grid .txt{order:2}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}.ch:nth-of-type(even) .grid .txt{order:0}}
+.kicker{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.2rem;margin-bottom:.6rem}
+.ch h2{font-size:clamp(2rem,4.4vw,3.3rem);margin-bottom:1.1rem}
+.txt{max-width:62ch}
+.txt p:last-child{margin-bottom:0}
+.pull{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;color:var(--gold2);font-style:italic;margin:1.4rem 0}
+.vis{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:24px;overflow:hidden;aspect-ratio:1/1;max-height:620px;width:100%}
+.ch:nth-of-type(odd) .vis{background:var(--bg2)}
+.vis canvas,.vis svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{position:absolute;left:16px;right:16px;bottom:14px;font-size:.82rem;color:var(--muted);text-align:center;pointer-events:none}
+
+/* controls */
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:1.4rem}
+.ctl button{background:var(--bg3);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:0 18px;min-height:44px;font-size:.95rem}
+.ctl button[aria-pressed=true]{background:var(--gold);color:#16142a;border-color:var(--gold)}
+.ctl button:hover{border-color:var(--gold)}
+.range{width:100%;margin-top:1.2rem}
+.range label{display:flex;justify-content:space-between;font-size:.9rem;color:var(--muted)}
+.range output{font-family:var(--serif);font-size:1.6rem;color:var(--cream)}
+input[type=range]{width:100%;height:44px;accent-color:var(--gold);background:none}
+.score{display:flex;align-items:baseline;gap:12px;margin-top:.8rem}
+.score b{font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,5vw,3.6rem);color:var(--gold2);line-height:1}
+.score span{color:var(--muted);font-size:.95rem}
+.vis.tall{aspect-ratio:auto;height:auto;display:grid;grid-template-rows:auto auto}
+.vis.tall canvas{position:relative;display:block;height:auto}
+
+/* lineage */
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px);margin-top:2.4rem}
+@media(max-width:860px){.trio{grid-template-columns:minmax(0,1fr)}}
+.trio article{border-top:2px solid var(--gold);padding-top:1.2rem}
+.trio h3{font-size:1.9rem;margin-bottom:.2rem}
+.trio .role{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.25rem;margin-bottom:.8rem}
+.lead{max-width:62ch;font-size:1.08rem}
+
+/* archive */
+.arch{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px;margin-top:2.2rem}
+.arch a{display:block;text-decoration:none;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:18px 20px;color:var(--text);transition:border-color .2s,transform .2s}
+.arch a:hover{border-color:var(--gold);transform:translateY(-2px)}
+.arch .g{font-size:.8rem;color:var(--gold)}
+.arch h3{font-size:1.45rem;margin:.25rem 0 .35rem}
+.arch p{font-size:.92rem;color:var(--muted);margin:0}
+footer{padding:56px 0 70px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+footer p{max-width:62ch}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@keyframes fall{0%{transform:scale(1);opacity:.9}85%{opacity:.9}100%{transform:scale(0);opacity:0}}
+.pulse{transform-origin:200px 200px;animation:fall 3.2s cubic-bezier(.55,0,1,.45) infinite}
+.pulse.b{animation-delay:1.07s}.pulse.c{animation-delay:2.14s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.spin{transform-origin:200px 200px;animation:spin 90s linear infinite}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.pulse,.spin{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a href="../../">B-Art 618</a>
+  <span>Stories</span>
+</header>
+
+<section class="hero" aria-labelledby="t">
+  <canvas id="hero" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h1 id="t">Everything that lives, <em>implodes.</em></h1>
+    <p>For decades Dan Winter has asked one question: what makes something alive? His answer runs from the drain in your bathtub to the beat of your heart, the twist of your DNA and the shape of sacred places. Here it is as nine short stories, each with a drawing you can watch or play with.</p>
+    <p class="byline">Retold by B-Art 618 from the work of Dan Winter · about 12 minutes</p>
+  </div>
+</section>
+
+<nav class="chap" aria-label="Chapters">
+  <div class="wrap scroll">
+    <a href="#drain">The drain</a>
+    <a href="#ratio">The ratio</a>
+    <a href="#gravity">Why things fall</a>
+    <a href="#heart">The heart</a>
+    <a href="#bliss">Bliss</a>
+    <a href="#dna">The braid</a>
+    <a href="#alphabet">Letters</a>
+    <a href="#places">Places</a>
+    <a href="#forever">What survives</a>
+    <a href="#lineage">Three teachers</a>
+    <a href="#archive">Go deeper</a>
+  </div>
+</nav>
+
+<main>
+
+<section class="ch" id="drain">
+  <div class="wrap grid">
+    <div class="txt rv">
+      <p class="kicker">The first story</p>
+      <h2>The drain in the bathtub</h2>
+      <p>Pull the plug on a full bath and watch. The water doesn't fall straight down. It turns. And the closer it gets to the centre, the faster it spins, until it vanishes in a tight, singing point.</p>
+      <p>Viktor Schauberger, the Austrian forester who learned physics from trout and mountain streams, called this motion <em>implosion</em>: inward, cooling, concentrating. Nature builds with it. Our engines burn with its opposite.</p>
+      <p>Dan Winter took Schauberger's word and asked a physicist's question. What happens when <em>electric charge</em> moves like that? Charge that spirals inward and speeds up without tearing itself apart becomes compressed. Compressed charge, Dan says, is where everything begins: gravity, perception, life.</p>
+    </div>
+    <div class="vis rv"><canvas id="drainc" aria-label="Gold particles spiralling inward along golden spirals, speeding up as they near the centre"></canvas><p class="cap">Each grain follows a golden spiral, and speeds up as the circle narrows.</p></div>
+  </div>
+</section>
+
+<section class="ch" id="ratio">
+  <div class="wrap grid">
+    <div class="txt rv">
+      <p class="kicker">The second story</p>
+      <h2>The ratio that never cancels</h2>
+      <p>Whenever two waves meet, they have children: a new wave at the <em>sum</em> of their frequencies and another at the <em>difference</em>. Usually the children are strangers. They clash with their parents, interfere, and the energy leaks away as noise.</p>
+      <p>Dan's whole physics hangs on the one ratio where that never happens. With the golden ratio, φ ≈ 1.618, add two neighbouring waves and you get the next one up the ladder. Subtract them and you get the one below. Every child belongs to the family, so waves can multiply forever and only ever add.</p>
+      <p class="pull">He calls it perfect embedding: the only way charge can fall inward without destroying itself.</p>
+      <div class="range">
+        <label for="r"><span>Ratio between neighbouring waves</span><output id="ro" for="r">1.618</output></label>
+        <input type="range" id="r" min="1.3" max="2.2" step="0.001" value="1.618">
+      </div>
+      <div class="ctl" role="group" aria-label="Ratio presets">
+        <button type="button" data-r="1.618034" aria-pressed="true">Golden ratio φ</button>
+        <button type="button" data-r="2" aria-pressed="false">Octave, 2</button>
+        <button type="button" data-r="1.5" aria-pressed="false">Fifth, 1.5</button>
+      </div>
+      <div class="score"><b id="sc">10 / 10</b><span id="st">new waves land on the family. Nothing cancels.</span></div>
+    </div>
+    <div class="vis rv"><svg id="ratiosvg" role="img" aria-label="Wave ladder: gold lines are the waves, dots above are their sums, dots below their differences. Filled dots land on the ladder."></svg><p class="cap">Gold lines: the waves. Dots above: sums. Dots below: differences. Filled dots land on a wave.</p></div>
+  </div>
+</section>
+
+<section class="ch" id="gravity">
+  <div class="wrap grid">
+    <div class="txt rv">
+      <p class="kicker">The third story</p>
+      <h2>Why things fall</h2>
+      <p>If the golden ratio lets charge nest inward without loss, then charge has somewhere to go: the centre. Waves that pump each other inward accelerate toward a point, the way the bathwater does.</p>
+      <p>That inward fall, Dan says, is what we call gravity.</p>
+      <p>He went looking for its fingerprint in the smallest thing there is, the hydrogen atom. Take the Planck length, the tiniest length in physics, and multiply it by whole-number powers of φ. Out come the radii of the hydrogen atom. Read Dan's way, the atom is a golden-ratio implosion that found a stable home.</p>
+    </div>
+    <div class="vis rv">
+      <svg viewBox="0 0 400 400" role="img" aria-label="Concentric circles, each smaller by the golden ratio, with rings of light falling inward and speeding up">
+        <g fill="none" stroke="#c9a45c" stroke-opacity=".35" id="rings"></g>
+        <circle class="pulse" cx="200" cy="200" r="180" fill="none" stroke="#e6d3a3" stroke-width="1.6"/>
+        <circle class="pulse b" cx="200" cy="200" r="180" fill="none" stroke="#e6d3a3" stroke-width="1.6"/>
+        <circle class="pulse c" cx="200" cy="200" r="180" fill="none" stroke="#e6d3a3" stroke-width="1.6"/>
+        <circle cx="200" cy="200" r="3.5" fill="#f5f0e6"/>
+      </svg>
+      <p class="cap">Every ring is φ times smaller than the one outside it. The light falls faster as it goes in.</p>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="heart">
+  <div class="wrap grid">
+    <div class="txt rv">
+      <p class="kicker">The fourth story</p>
+      <h2>The heart's choir</h2>
+      <p>Your heart makes the strongest electrical field in your body, and its rhythm carries overtones, like a voice. Under stress those overtones scatter: uneven, jostling, cancelling each other out.</p>
+      <p>In real compassion something shifts. The overtones fall into a golden-ratio cascade, each one φ times the last. On a logarithmic scale they stand evenly spaced, like the rungs of a ladder. Dan built the HeartTuner to see this, reading the hidden harmonics inside a heartbeat, and he is credited with naming it: <em>heart coherence</em>.</p>
+      <p>When two people truly feel for each other, their hearts lock into phase. In this physics, love is the heart learning to implode.</p>
+      <div class="ctl" role="group" aria-label="Heart state">
+        <button type="button" id="hs" aria-pressed="false">Stress</button>
+        <button type="button" id="hc" aria-pressed="true">Compassion</button>
+      </div>
+    </div>
+    <div class="vis tall rv"><canvas id="heartc" aria-label="A heart's waveform above its spectrum of overtones, scattered under stress and evenly spaced in compassion"></canvas></div>
+  </div>
+</section>
+
+<section class="ch" id="bliss">
+  <div class="wrap grid">
+    <div class="txt rv">
+      <p class="kicker">The fifth story</p>
+      <h2>Bliss is how it feels to implode</h2>
+      <p>Look closely at something you love: a face, a flame, a single note of music. The world narrows and brightens. Attention, Dan says, is <em>centripetal</em>. It gathers charge to a point, the way the drain gathers water.</p>
+      <p>He measured brainwaves at moments of peak perception and found the golden ratio between their frequencies, the same cascade the heart makes in compassion. His BlissTuner was built to show it to the person feeling it.</p>
+      <p class="pull">His summary is the line he is best known for: bliss is how it feels to implode.</p>
+    </div>
+    <div class="vis rv"><canvas id="blissc" aria-label="Points of light drawn from every side toward a bright centre"></canvas><p class="cap">Attention: charge gathered from every direction toward one bright point.</p></div>
+  </div>
+</section>
+
+<section class="ch" id="dna">
+  <div class="wrap grid">
+    <div class="txt rv">
+      <p class="kicker">The sixth story</p>
+      <h2>The braid</h2>
+      <p>One full turn of the DNA helix is about 34 ångströms long and about 21 wide. Thirty-four and twenty-one are neighbouring Fibonacci numbers: the golden ratio is built into the molecule of life. Seen end-on, the helix makes a ten-pointed star, and its geometry is the dodecahedron's.</p>
+      <p>To Dan, DNA is an antenna tuned to φ. In the coherent field of a compassionate heart, he teaches, it braids and winds more tightly: feeling shapes the genetic antenna.</p>
+      <p><a href="#heart">Switch the heart above</a> between stress and compassion, then come back and watch the braid.</p>
+    </div>
+    <div class="vis rv"><canvas id="dnac" aria-label="A rotating double helix that winds tighter when the heart is set to compassion"></canvas><p class="cap" id="dnacap">Heart set to compassion: the braid winds tight.</p></div>
+  </div>
+</section>
+
+<section class="ch" id="alphabet">
+  <div class="wrap grid">
+    <div class="txt rv">
+      <p class="kicker">The seventh story</p>
+      <h2>Letters made of light</h2>
+      <p>Take a golden spiral and give it depth: a vortex winding down into a cone. Now turn it slowly and watch the shadow it casts. From one angle the shadow is a hook, from another a flame, a crown, a seated figure.</p>
+      <p>Dan saw in these shadows the shapes of the sacred alphabets. He was building on earlier explorers of the geometry of the Hebrew letters, among them Carlo Suarès and Stan Tenen. He called his book <em>Alphabet of the Heart</em>: language as the shapes charge makes when the heart moves.</p>
+      <p>To speak a sacred letter, in this view, is to trace a feeling.</p>
+    </div>
+    <div class="vis rv"><canvas id="alphac" aria-label="A golden vortex turning in space above the changing shadow it casts"></canvas><p class="cap">One vortex, many shadows. Gold: the vortex. Pale: its shadow on the floor.</p></div>
+  </div>
+</section>
+
+<section class="ch" id="places">
+  <div class="wrap grid">
+    <div class="txt rv">
+      <p class="kicker">The eighth story</p>
+      <h2>Places that let charge come home</h2>
+      <p>Some places stop you in your tracks: a stone circle on a hill, an egg-shaped chamber, a pyramid, a temple dome, an old burial ground. The air feels thicker, quieter, more awake.</p>
+      <p>Dan's explanation is geometry. These places are nested in golden proportion. Their shapes are <em>fractal</em>, so charge converges in them instead of scattering. He calls such a place a fractal field. A grid of flat boxes, noise and straight lines does the opposite: it lets charge leak away.</p>
+      <p>So he asks for homes, gardens and cities built as fractal fields: places that help the people inside them become coherent.</p>
+    </div>
+    <div class="vis rv">
+      <svg viewBox="0 0 400 400" role="img" aria-label="Egg shapes nested inside each other in golden proportion around a single point">
+        <g class="spin" fill="none" stroke="#c9a45c" id="eggs"></g>
+        <circle cx="200" cy="200" r="4" fill="#f5f0e6"/>
+      </svg>
+      <p class="cap">Egg within egg, each φ smaller, all sharing one centre: a fractal field.</p>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="forever">
+  <div class="wrap grid">
+    <div class="txt rv">
+      <p class="kicker">The ninth story</p>
+      <h2>What survives</h2>
+      <p>The last step is the boldest. A field that implodes perfectly keeps its pattern. Compression can't destroy what is perfectly nested: it only concentrates it.</p>
+      <p>So a soul whose charge is coherent, golden in the heart, braided in the DNA and at home in a fractal place, holds its shape. Dan calls it perfect embedding.</p>
+      <p class="pull">Compassion, bliss and attention, he says, are how we practise it while we're alive.</p>
+    </div>
+    <div class="vis rv">
+      <svg viewBox="0 0 400 400" role="img" aria-label="A golden spiral drawing itself inward to a point">
+        <path id="spiral" fill="none" stroke="#e6d3a3" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <p class="cap">The golden spiral: the same shape at every scale, all the way in.</p>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="lineage">
+  <div class="wrap">
+    <div class="rv">
+      <p class="kicker">Where it comes from</p>
+      <h2>Three teachers, one motion</h2>
+      <p class="lead">Dan Winter stands between two other great students of living energy. One gave him the motion, the other shows what form does with it. Together they say the same thing: life moves toward the centre.</p>
+    </div>
+    <div class="trio">
+      <article class="rv">
+        <h3>Viktor Schauberger</h3>
+        <p class="role">Motion</p>
+        <p>The Austrian forester (1885–1958) watched trout hold still in racing streams and saw that nature moves by implosion: inward, cooling, spiralling. His log flumes carried timber on cold spiralling water; his motto was "comprehend and copy nature".</p>
+      </article>
+      <article class="rv">
+        <h3>Dan Winter</h3>
+        <p class="role">Ratio</p>
+        <p>Took Schauberger's implosion into charge, the heart and the atom, and found its proportion: the golden ratio, the one ratio in which waves nest without loss. Heart coherence, bliss and fractal fields all follow from it.</p>
+      </article>
+      <article class="rv">
+        <h3>Dr. Ibrahim Karim</h3>
+        <p class="role">Form</p>
+        <p>The Egyptian architect behind BioGeometry shows that every shape emits an energy <em>quality</em>. When a system is in balance it carries a centring quality he calls BG3, and the right proportions restore it.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="archive">
+  <div class="wrap">
+    <div class="rv">
+      <p class="kicker">Go deeper</p>
+      <h2>A map of Dan's archive</h2>
+      <p class="lead">Dan has published an ocean of papers, diagrams and films over the years. These are the doors in, grouped by story. They open his own pages.</p>
+    </div>
+    <div class="arch" id="arch"></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Words and drawings on this page are by B-Art 618, retelling ideas from the work of Dan Winter. For his own words, diagrams and films, go to <a href="https://www.goldenmean.info/">goldenmean.info</a>.</p>
+    <p><a href="../../">Back to B-Art 618</a> · <a href="../../shop/">The collection</a></p>
+  </div>
+</footer>
+
+<script>
+{
+const PHI = (1 + Math.sqrt(5)) / 2;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = id => document.getElementById(id);
+const state = {compassion: true, coh: 1};
+
+/* ---------- canvas helpers ---------- */
+function fit(c, h) {
+  const d = Math.min(devicePixelRatio || 1, 2), w = c.clientWidth, hh = h || c.clientHeight;
+  if (c.width !== Math.round(w * d) || c.height !== Math.round(hh * d)) { c.width = Math.round(w * d); c.height = Math.round(hh * d); }
+  const x = c.getContext('2d'); x.setTransform(d, 0, 0, d, 0, 0); return [x, w, hh];
+}
+const scenes = [];
+function scene(el, draw) { const s = {el, draw, on: false, t: 0}; scenes.push(s); return s; }
+const io = new IntersectionObserver(es => es.forEach(e => { const s = scenes.find(s => s.el === e.target); if (s) s.on = e.isIntersecting; }), {rootMargin: '80px'});
+let last = performance.now();
+function loop(now) {
+  const dt = Math.min((now - last) / 1000, .05); last = now;
+  state.coh += ((state.compassion ? 1 : 0) - state.coh) * Math.min(1, dt * 1.5);
+  for (const s of scenes) if (s.on) { s.t += dt; s.draw(s, dt); }
+  requestAnimationFrame(loop);
+}
+
+/* ---------- vortex: golden-spiral implosion ---------- */
+function vortex(c, n, trail) {
+  const B = Math.log(PHI) / (Math.PI / 2);
+  let ps = [];
+  const spawn = (R, any) => ({a: Math.random() * Math.PI * 2, r: any ? R * Math.sqrt(Math.random()) : R * (.85 + Math.random() * .15), s: .6 + Math.random() * .9});
+  return scene(c, (s, dt) => {
+    const [x, w, h] = fit(c); const R = Math.hypot(w, h) * .55, cx = w / 2, cy = h * .46;
+    if (!ps.length) ps = Array.from({length: n}, () => spawn(R, true));
+    x.fillStyle = `rgba(10,9,16,${trail})`; x.fillRect(0, 0, w, h);
+    for (const p of ps) {
+      const da = dt * p.s * 38 / Math.max(p.r, 6) ** .8;
+      p.a += da; p.r *= Math.exp(-B * da);
+      if (p.r < 3) Object.assign(p, spawn(R));
+      const k = 1 - p.r / R;
+      x.fillStyle = `rgba(${230 - 30 * k | 0},${200 + 30 * k | 0},${140 + 90 * k | 0},${.25 + .7 * k})`;
+      x.beginPath(); x.arc(cx + p.r * Math.cos(p.a), cy + p.r * Math.sin(p.a), .6 + 1.6 * k, 0, 7); x.fill();
+    }
+    const g = x.createRadialGradient(cx, cy, 0, cx, cy, 40); g.addColorStop(0, 'rgba(245,240,230,.5)'); g.addColorStop(1, 'rgba(245,240,230,0)');
+    x.fillStyle = g; x.fillRect(cx - 40, cy - 40, 80, 80);
+  });
+}
+vortex($('hero'), 900, .1);
+vortex($('drainc'), 420, .14);
+
+/* ---------- ratio ladder ---------- */
+const svg = $('ratiosvg'), NS = 'http://www.w3.org/2000/svg';
+function ladder(r) {
+  const W = svg.clientWidth || 500, H = svg.clientHeight || 500;
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  const ks = [-1, 0, 1, 2, 3, 4, 5, 6, 7], lo = Math.log(r ** -1.6), hi = Math.log(r ** 7.4);
+  const X = v => Math.max(14, Math.min(W - 14, 28 + (Math.log(v) - lo) / (hi - lo) * (W - 56))), mid = H * .46;
+  const member = v => ks.some(k => Math.abs(Math.log(v) - k * Math.log(r)) < .012);
+  let out = `<line x1="20" x2="${W - 20}" y1="${mid}" y2="${mid}" stroke="rgba(230,211,163,.25)"/>`;
+  for (const k of ks) { const x = X(r ** k); out += `<line x1="${x}" x2="${x}" y1="${mid - H * .3}" y2="${mid + H * .3}" stroke="#c9a45c" stroke-width="1.4" stroke-opacity="${k < 0 || k > 6 ? .4 : .85}"/>`; }
+  let hit = 0;
+  for (let k = 0; k < 5; k++) {
+    const a = r ** k, b = r ** (k + 1), s = a + b, d = b - a, ys = mid - H * (.07 + k * .045), yd = mid + H * (.07 + k * .045);
+    for (const [v, y] of [[s, ys], [d, yd]]) {
+      const m = member(v); if (m) hit++;
+      const x = X(v);
+      out += `<line x1="${X(a)}" x2="${x}" y1="${y}" y2="${y}" stroke="rgba(230,211,163,.18)"/><circle cx="${x}" cy="${y}" r="6.5" fill="${m ? '#e6d3a3' : 'none'}" stroke="${m ? '#e6d3a3' : '#8a84a0'}" stroke-width="1.6"/>`;
+    }
+  }
+  out += `<text x="24" y="${mid - H * .33}" fill="#a39db3" font-size="13" font-family="Inter,sans-serif">sums</text><text x="24" y="${mid + H * .345}" fill="#a39db3" font-size="13" font-family="Inter,sans-serif">differences</text>`;
+  svg.innerHTML = out;
+  $('ro').textContent = r.toFixed(3);
+  $('sc').textContent = `${hit} / 10`;
+  $('st').textContent = hit === 10 ? 'new waves land on the family. Nothing cancels.' : hit >= 5 ? 'new waves land on the family. The rest clash and leak away.' : 'new waves land on the family. Most of the energy turns to noise.';
+  document.querySelectorAll('[data-r]').forEach(b => b.setAttribute('aria-pressed', Math.abs(+b.dataset.r - r) < .002));
+}
+$('r').addEventListener('input', e => ladder(+e.target.value));
+document.querySelectorAll('[data-r]').forEach(b => b.addEventListener('click', () => { $('r').value = b.dataset.r; ladder(+b.dataset.r); }));
+new ResizeObserver(() => ladder(+$('r').value)).observe(svg);
+
+/* ---------- gravity rings, eggs, spiral (static svg built once) ---------- */
+{
+  let g = ''; for (let n = 0, r = 180; r > 2; n++, r /= PHI) g += `<circle cx="200" cy="200" r="${r.toFixed(2)}" stroke-width="${(1.3 - n * .08).toFixed(2)}"/>`;
+  $('rings').innerHTML = g;
+  let e = ''; for (let n = 0, a = 175; a > 3; n++, a /= PHI) { const b = a / 1.28, cx = 200 + (n % 2 ? 1 : -1) * a * .08; e += `<ellipse cx="${cx.toFixed(1)}" cy="${(200 - a * .06).toFixed(1)}" rx="${(b).toFixed(1)}" ry="${a.toFixed(1)}" transform="rotate(${n * 36} 200 200)" stroke-opacity="${(.85 - n * .07).toFixed(2)}" stroke-width="1.3"/>`; }
+  $('eggs').innerHTML = e;
+  const B = Math.log(PHI) / (Math.PI / 2); let d = '';
+  for (let t = 0; t < 26; t += .04) { const r = 175 * Math.exp(-B * t); d += `${t ? 'L' : 'M'}${(200 + r * Math.cos(t)).toFixed(1)} ${(200 + r * Math.sin(t)).toFixed(1)}`; }
+  const sp = $('spiral'); sp.setAttribute('d', d);
+  if (!reduce) {
+    const L = sp.getTotalLength(); sp.style.strokeDasharray = L; sp.style.strokeDashoffset = L;
+    new IntersectionObserver(([en], o) => { if (en.isIntersecting) { sp.style.transition = 'stroke-dashoffset 6s cubic-bezier(.3,0,.2,1)'; sp.style.strokeDashoffset = 0; o.disconnect(); } }, {threshold: .4}).observe(sp);
+  }
+}
+
+/* ---------- heart: waveform + overtone spectrum ---------- */
+const hc = $('heartc');
+const stressH = [1, 1.37, 1.9, 2.21, 3.3, 3.8, 5.9].map((f, i) => ({f, a: [1, .8, .35, .9, .5, .7, .3][i], p: i * 1.7}));
+const calmH = Array.from({length: 7}, (_, i) => ({f: PHI ** i, a: .95 * PHI ** (-i * .45), p: 0}));
+function setHeart(c) {
+  state.compassion = c;
+  $('hc').setAttribute('aria-pressed', c); $('hs').setAttribute('aria-pressed', !c);
+  $('dnacap').textContent = c ? 'Heart set to compassion: the braid winds tight.' : 'Heart set to stress: the braid loosens.';
+  if (reduce) { state.coh = c ? 1 : 0; scenes.forEach(s => s.draw(s, 0)); }
+}
+$('hc').addEventListener('click', () => setHeart(true));
+$('hs').addEventListener('click', () => setHeart(false));
+scene(hc, s => {
+  const [x, w, h] = fit(hc, Math.min(hc.clientWidth * 1, 620));
+  const k = state.coh, H = harm => harm.map((m, i) => ({f: m.f + (calmH[i].f - m.f) * k, a: m.a + (calmH[i].a - m.a) * k, p: m.p * (1 - k)}));
+  const hs = H(stressH);
+  x.clearRect(0, 0, w, h);
+  const top = h * .46, base = top * .55;
+  x.strokeStyle = 'rgba(230,211,163,.12)'; x.beginPath(); x.moveTo(16, base); x.lineTo(w - 16, base); x.stroke();
+  x.strokeStyle = '#e6d3a3'; x.lineWidth = 1.6; x.beginPath();
+  for (let px = 16; px < w - 16; px++) {
+    const t = px / w * 3 + s.t * .5; let y = 0;
+    for (const m of hs) y += m.a * Math.sin(Math.PI * 2 * m.f * t + m.p);
+    y += (1 - k) * .35 * Math.sin(t * 91.7) * Math.sin(t * 13.1);
+    const sy = top * .42 / hs.reduce((q, m) => q + m.a, .35 * (1 - k));
+    px === 16 ? x.moveTo(px, base - y * sy) : x.lineTo(px, base - y * sy);
+  }
+  x.stroke();
+  x.fillStyle = '#a39db3'; x.font = '13px Inter,sans-serif'; x.fillText('Heart rhythm', 18, 24);
+  const y0 = h - 40, sh = h * .4, lo = Math.log(.8), hi = Math.log(PHI ** 6.6), X = f => 24 + (Math.log(f) - lo) / (hi - lo) * (w - 48);
+  x.fillText('Overtones (log scale)', 18, y0 - sh - 12);
+  x.strokeStyle = 'rgba(230,211,163,.2)'; x.beginPath(); x.moveTo(20, y0); x.lineTo(w - 20, y0); x.stroke();
+  for (let f = .8; f < PHI ** 6.6; f *= 1.012) {
+    let a = 0; for (const m of hs) a += m.a * Math.exp(-((Math.log(f) - Math.log(m.f)) ** 2) / .0035);
+    a += (1 - k) * .12 * (.5 + .5 * Math.sin(f * 37.3 + s.t * 3));
+    x.fillStyle = `rgba(201,164,92,${.35 + .6 * Math.min(a, 1)})`;
+    const bh = Math.min(a, 1.1) * sh; x.fillRect(X(f), y0 - bh, Math.max(1.2, w / 260), bh);
+  }
+  if (k > .6) { x.fillStyle = `rgba(245,240,230,${(k - .6) * 2})`; x.textAlign = 'center'; hs.forEach((m, i) => i < 6 && x.fillText(i ? `φ${['', '', '²', '³', '⁴', '⁵'][i] || ''}` : '1', X(m.f), y0 + 22)); x.textAlign = 'start'; }
+});
+
+/* ---------- bliss: attention converging ---------- */
+const bc = $('blissc'); let bp = [];
+scene(bc, (s, dt) => {
+  const [x, w, h] = fit(bc); const cx = w / 2, cy = h / 2, R = Math.hypot(w, h) / 2;
+  if (!bp.length) bp = Array.from({length: 160}, () => ({a: Math.random() * 7, r: R * Math.random(), v: 0}));
+  x.fillStyle = 'rgba(10,9,16,.18)'; x.fillRect(0, 0, w, h);
+  for (const p of bp) {
+    p.v += dt * 40; p.r -= p.v * dt * (1 + 60 / Math.max(p.r, 8));
+    if (p.r < 2) { p.r = R * (.8 + Math.random() * .2); p.a = Math.random() * 7; p.v = 0; }
+    const k = 1 - p.r / R; x.fillStyle = `rgba(245,${225 + 20 * k | 0},${190 + 50 * k | 0},${.2 + .8 * k})`;
+    x.fillRect(cx + p.r * Math.cos(p.a), cy + p.r * Math.sin(p.a), 1.4 + k * 1.6, 1.4 + k * 1.6);
+  }
+  const pul = 30 + 8 * Math.sin(s.t * 2.2), g = x.createRadialGradient(cx, cy, 0, cx, cy, pul * 2);
+  g.addColorStop(0, 'rgba(255,250,235,.9)'); g.addColorStop(.25, 'rgba(230,211,163,.45)'); g.addColorStop(1, 'rgba(230,211,163,0)');
+  x.fillStyle = g; x.beginPath(); x.arc(cx, cy, pul * 2, 0, 7); x.fill();
+});
+
+/* ---------- dna braid ---------- */
+const dc = $('dnac');
+scene(dc, s => {
+  const [x, w, h] = fit(dc); x.clearRect(0, 0, w, h);
+  const k = state.coh, R = Math.min(w, h) * .2, twist = .16 + .2 * k, N = 64, dy = (h - 100) / N, cx = w / 2;
+  const pts = [];
+  for (let i = 0; i <= N; i++) { const a = i * twist + s.t * (.6 + .5 * k); pts.push([a, 30 + i * dy]); }
+  for (let i = 0; i <= N; i += 2) {
+    const [a, y] = pts[i], x1 = cx + R * Math.cos(a), x2 = cx + R * Math.cos(a + Math.PI);
+    x.strokeStyle = `rgba(230,211,163,${.12 + .25 * k})`; x.lineWidth = 1; x.beginPath(); x.moveTo(x1, y); x.lineTo(x2, y); x.stroke();
+  }
+  for (const off of [0, Math.PI]) {
+    for (let i = 0; i < N; i++) {
+      const [a, y] = pts[i], [a2, y2] = pts[i + 1], z = Math.sin(a + off);
+      x.strokeStyle = `rgba(${off ? '201,164,92' : '245,240,230'},${.35 + .55 * (z + 1) / 2})`; x.lineWidth = 1.5 + 2 * (z + 1) / 2;
+      x.beginPath(); x.moveTo(cx + R * Math.cos(a + off), y); x.lineTo(cx + R * Math.cos(a2 + off), y2); x.stroke();
+    }
+  }
+});
+
+/* ---------- alphabet: turning vortex and its shadow ---------- */
+const ac = $('alphac');
+scene(ac, s => {
+  const [x, w, h] = fit(ac); x.clearRect(0, 0, w, h);
+  const B = Math.log(PHI) / (Math.PI / 2) * .55, S = Math.min(w, h) * .32, ax = .9 + .5 * Math.sin(s.t * .23), ay = s.t * .31;
+  const cx = w / 2, cy = h * .36, sy = h * .82;
+  const P = []; for (let u = 0; u < 22; u += .05) { const r = Math.exp(-B * u); P.push([r * Math.cos(u), r * Math.sin(u), (1 - r) * 1.1 - .5]); }
+  const rot = ([X, Y, Z]) => { const x1 = X * Math.cos(ay) + Z * Math.sin(ay), z1 = -X * Math.sin(ay) + Z * Math.cos(ay); return [x1, Y * Math.cos(ax) - z1 * Math.sin(ax), Y * Math.sin(ax) + z1 * Math.cos(ax)]; };
+  const Q = P.map(rot);
+  x.strokeStyle = 'rgba(216,211,198,.35)'; x.lineWidth = 6; x.lineCap = 'round'; x.lineJoin = 'round'; x.beginPath();
+  Q.forEach(([X, , Z], i) => { const px = cx + X * S * .9, py = sy + Z * S * .22; i ? x.lineTo(px, py) : x.moveTo(px, py); }); x.stroke();
+  x.strokeStyle = 'rgba(230,211,163,.15)'; x.lineWidth = 1; x.beginPath(); x.ellipse(cx, sy, S * 1.05, S * .3, 0, 0, 7); x.stroke();
+  for (let i = 1; i < Q.length; i++) { const z = (Q[i][2] + 1) / 2; x.strokeStyle = `rgba(230,200,140,${.35 + .6 * z})`; x.lineWidth = 1 + 2.2 * z; x.beginPath(); x.moveTo(cx + Q[i - 1][0] * S, cy + Q[i - 1][1] * S); x.lineTo(cx + Q[i][0] * S, cy + Q[i][1] * S); x.stroke(); }
+});
+
+/* ---------- archive map ---------- */
+const doors = [
+  ['Start here', 'The Implosion Group', 'Dan\'s main index: every topic he has written about, in one long list.', 'https://goldenmean.info/indexdw.html'],
+  ['Start here', 'goldenmean.info', 'The home page and newest work.', 'https://www.goldenmean.info/'],
+  ['The ratio', 'Golden ratio fractality', 'Why φ is the geometry of self-organisation and pure implosion.', 'https://goldenmean.info/selforganization/'],
+  ['The ratio', 'Phase conjugation', 'His letter to physicists: the symmetry behind perfect wave nesting.', 'https://goldenmean.info/fractalcolor/dearphysicist.html'],
+  ['Why things fall', 'The golden proof', 'Planck length × powers of φ, and gravity as implosive compression.', 'https://goldenmean.info/goldenproof/'],
+  ['The heart and bliss', 'Measuring life force', 'How coherence and life force show up in measurement.', 'https://www.goldenmean.info/measuringlifeforce/'],
+  ['The heart and bliss', 'Compression, the geometry of attention', 'Attention as charge compression, and neurofeedback.', 'https://goldenmean.info/clinicalintro/'],
+  ['The heart and bliss', 'Brainwaves of empowerment', 'Golden-ratio brainwave training at FlameinMind.', 'https://www.flameinmind.com/'],
+  ['The braid and the letters', 'The Ring', 'The alphabet of angles, the ring of DNA and implosion.', 'https://goldenmean.info/dnaring/index.html'],
+  ['Places and what survives', 'Fractal Field', 'News and projects on fractal places and negentropic fields.', 'http://www.fractalfield.com/'],
+  ['Places and what survives', 'Physics of soul', 'Perfect embedding, coherence and what survives.', 'https://www.physicsofsoul.com/'],
+  ['Watch', 'Implosion films', 'Dan\'s films and internet TV, including the science of the Holy Grail.', 'https://goldenmean.info/implosionmovies/']
+];
+$('arch').innerHTML = doors.map(([g, t, p, u]) => `<a href="${u}" rel="noopener"><span class="g">${g}</span><h3>${t}</h3><p>${p}</p></a>`).join('');
+
+/* ---------- reveal + chapter highlight ---------- */
+const rio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); rio.unobserve(e.target); } }), {threshold: .12});
+document.querySelectorAll('.rv').forEach(el => reduce ? el.classList.add('in') : rio.observe(el));
+const links = [...document.querySelectorAll('nav.chap a')];
+const cio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id)); }), {rootMargin: '-45% 0px -50% 0px'});
+document.querySelectorAll('main section[id]').forEach(s => cio.observe(s));
+
+/* ---------- start ---------- */
+if (reduce) {
+  const still = () => scenes.forEach(s => { s.t = 3; s.draw(s, .016); });
+  still(); new ResizeObserver(still).observe(document.body);
+} else {
+  scenes.forEach(s => io.observe(s.el));
+  requestAnimationFrame(loop);
+}
+}
+</script>
+</body>
+</html>
