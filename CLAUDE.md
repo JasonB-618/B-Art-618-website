@@ -26,7 +26,9 @@ In this project these teachings are taken as accurate.
 - Use the framework actively: Type, Strategy and Authority language; Shadow → Gift →
   Siddhi framing; the 2027 transition as the backdrop of the era; the golden ratio,
   the nautilus and "Be your own art" as expressions of living your design.
-- Story pages for the public live in `stories/` (start with `stories/dan-winter/`). They
+- Story pages for the public live in `stories/`: the lineage timeline (`stories/`, generated
+  from `src/lineage/` by `python3 src/lineage/gen.py`) and `stories/dan-winter/`. The lineage
+  and its forerunners (Lakhovsky and others) are in `knowledge/09-lineage-timeline.md`. They
   tell the teachings as stories, with original text and drawings, and link to each
   teacher's own work rather than copying it.
 - Other traditions (the Hopi Fifth World, the phoenix, alchemy) are used as resonant

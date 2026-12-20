@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The living lineage: one story, told for 2,500 years · B-Art 618</title>
+<meta name="claude:search" content="A long illustrated timeline that brings together the stories of {{N}} people, from Pythagoras and Kepler through Lakhovsky, Viktor Schauberger, Ibrahim Karim, Ra Uru Hu, Dan Winter and Richard Rudd to modern water and golden-ratio physics. Six coloured threads (vortex and water, golden ratio, resonance, form, heart, cycles) run through it; readers can filter by thread, jump between seven eras and follow a woven chart of who connects to whom. Dark night palette with gold drawings, like an illustrated history of ideas.">
+<meta name="description" content="From Pythagoras's string to Schauberger's vortex, Lakhovsky's copper ring, BioGeometry, Human Design, Dan Winter, the Gene Keys and today's water physics: {{N}} people, one story, in chronological order.">
+<link rel="canonical" href="https://www.b-art618.com/stories/">
+<style>
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300 700;font-display:swap;src:url(../assets/fonts/cormorant-garamond-normal-400.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300 700;font-display:swap;src:url(../assets/fonts/cormorant-garamond-italic-400.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(../assets/fonts/inter-normal-var.woff2) format('woff2')}
+:root{color-scheme:dark;--bg:#0a0910;--bg2:#12101c;--bg3:#1a1729;--gold:#c9a45c;--gold2:#e6d3a3;--gold3:#9c7a3a;--cream:#f5f0e6;--text:#d8d3c6;--muted:#a39db3;--line:rgba(230,211,163,.16);--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--text);font:16.5px/1.7 var(--sans);font-weight:350;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--gold2)}
+a:hover{color:var(--cream)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--cream);margin:0;line-height:1.05}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,100% - 2*clamp(16px,5vw,48px));margin-inline:auto}
+
+.top{position:absolute;inset:0 0 auto;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(16px,5vw,48px)}
+.top a{text-decoration:none;color:var(--cream);font-family:var(--serif);font-size:1.35rem}
+.top span{font-size:.85rem;color:var(--muted)}
+
+.hero{position:relative;min-height:min(94vh,900px);display:grid;align-items:end;overflow:hidden;background:radial-gradient(ellipse at 62% 40%,#1d1830 0%,var(--bg) 64%)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2;padding-bottom:clamp(40px,8vh,90px)}
+.hero h1{font-size:clamp(2.6rem,7.2vw,6.2rem);max-width:13ch;letter-spacing:-.01em}
+.hero h1 em{color:var(--gold2)}
+.hero p{max-width:54ch;font-size:clamp(1rem,1.6vw,1.18rem);margin-top:1.2rem}
+.byline{font-size:.88rem;color:var(--muted);margin-top:1.4rem}
+
+/* threads intro */
+.threads{padding:clamp(56px,9vh,100px) 0 clamp(40px,6vh,64px);background:var(--bg2);border-block:1px solid var(--line)}
+.kicker{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.2rem;margin-bottom:.6rem}
+.threads h2,.era h2,.close h2,.ends h2{font-size:clamp(2rem,4.4vw,3.3rem);margin-bottom:1rem}
+.lead{max-width:64ch;font-size:1.06rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:1.6rem 0 0}
+.chips button{display:inline-flex;align-items:center;gap:9px;background:var(--bg3);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:0 16px;min-height:44px;font:inherit;font-size:.93rem;cursor:pointer}
+.chips button i{width:10px;height:10px;border-radius:50%;background:var(--c,var(--gold))}
+.chips button:hover{border-color:var(--c,var(--gold))}
+.chips button[aria-pressed=true]{background:var(--c,var(--gold));color:#14121f;border-color:var(--c,var(--gold))}
+.chips button[aria-pressed=true] i{background:#14121f}
+.chips .all i{background:conic-gradient(#6fb7c4,#d9b45f,#a796dc,#d08a5a,#e690a8,#9fc48a,#6fb7c4)}
+.chips .tpb i{background:none;border:1px solid var(--cream)}
+.status{font-size:.88rem;color:var(--muted);margin-top:.9rem;min-height:1.5em}
+.braid{margin-top:1.6rem;overflow-x:auto;border:1px solid var(--line);border-radius:20px;background:var(--bg);scrollbar-color:var(--gold3) transparent}
+.braid svg{display:block;width:100%;min-width:980px;height:auto}
+.braid .bl{font:600 10.5px var(--sans);fill:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.braid .ll{font:500 12px var(--sans)}
+.braid .col{cursor:pointer}
+.braid .col circle{transition:r .2s,opacity .3s}
+.braid .col:hover circle,.braid .col:focus circle{r:8}
+.braid .col:hover rect,.braid .col:focus rect{fill:rgba(230,211,163,.08)}
+.braid .lane,.braid .col{transition:opacity .3s}
+.braid.f .lane:not(.on){opacity:.25}
+.braid.f .col.off{opacity:.22}
+.hint{font-size:.82rem;color:var(--muted);margin-top:.6rem}
+
+/* era nav */
+nav.eras{background:var(--bg);border-bottom:1px solid var(--line);z-index:5;position:sticky;top:0}
+nav.eras .scroll{display:flex;gap:4px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+nav.eras a{flex:none;text-decoration:none;color:var(--muted);font-size:.9rem;padding:8px 14px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+nav.eras a:hover,nav.eras a.on{color:var(--cream);background:var(--bg3)}
+
+/* eras and timeline */
+.era{padding:clamp(64px,10vh,120px) 0 clamp(40px,6vh,70px);border-bottom:1px solid var(--line)}
+.era:nth-of-type(even){background:linear-gradient(180deg,var(--bg2),var(--bg) 70%)}
+.eh{margin-bottom:clamp(28px,5vh,52px)}
+.tl{list-style:none;margin:0;padding:0 0 0 clamp(22px,4vw,44px);position:relative}
+.tl::before{content:"";position:absolute;left:clamp(5px,1.2vw,12px);top:8px;bottom:8px;width:1px;background:linear-gradient(var(--gold3),rgba(156,122,58,.15))}
+.ev{position:relative;margin:0 0 clamp(18px,3vh,28px);transition:opacity .35s}
+.ev::before{content:"";position:absolute;left:calc(-1*clamp(22px,4vw,44px) + clamp(5px,1.2vw,12px) - 6px);top:30px;width:13px;height:13px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px var(--bg),0 0 18px var(--c)}
+.ev.turn::after{content:"";position:absolute;left:calc(-1*clamp(22px,4vw,44px) + clamp(5px,1.2vw,12px) - 12px);top:24px;width:23px;height:23px;border-radius:50%;border:1px solid var(--cream);opacity:.6}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,30px) clamp(20px,3.2vw,34px);max-width:820px}
+.era:nth-of-type(even) .card{background:var(--bg3)}
+.when{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2rem);color:var(--c);line-height:1;margin:0 0 .5rem}
+.ev h3{font-size:clamp(1.55rem,2.6vw,2rem)}
+.life{font-size:.86rem;color:var(--muted);margin:.35rem 0 1rem}
+.body p{max-width:66ch}
+.echo{border-left:2px solid var(--c);padding:.1rem 0 .1rem 1rem;font-family:var(--serif);font-style:italic;font-size:1.18rem;line-height:1.35;color:var(--gold2)}
+.go a{display:inline-flex;align-items:center;gap:.4em;min-height:44px;text-decoration:none;border-bottom:1px solid var(--gold3);font-weight:500}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:.6rem 0 0;padding:0}
+.tags li{font-size:.76rem;color:var(--c);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:999px;padding:2px 10px}
+.tp{display:inline-block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cream);border:1px solid rgba(245,240,230,.45);border-radius:999px;padding:3px 10px;margin-bottom:.9rem}
+.ev.feature .card{max-width:none;border-color:rgba(201,164,92,.5);background:radial-gradient(ellipse at 85% 40%,rgba(201,164,92,.1),transparent 60%),var(--bg2);padding:clamp(24px,4vw,46px)}
+.era:nth-of-type(even) .ev.feature .card{background:radial-gradient(ellipse at 85% 40%,rgba(201,164,92,.1),transparent 60%),var(--bg3)}
+.ev.feature h3{font-size:clamp(2.1rem,4.4vw,3.2rem)}
+.ev.feature .when{font-size:clamp(1.6rem,3vw,2.3rem)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(22px,4vw,56px);align-items:center}
+.motif{aspect-ratio:1/1;width:100%;max-width:420px;justify-self:center}
+.motif svg{width:100%;height:100%;display:block;overflow:visible}
+@media(max-width:860px){.fgrid{grid-template-columns:minmax(0,1fr)}.motif{max-width:260px;order:-1}}
+
+/* filtering */
+.ev.dim{opacity:.32}
+.ev.dim .body,.ev.dim .motif{display:none}
+.ev.dim .card{padding-block:16px}
+.ev.dim .life{margin-bottom:.4rem}
+
+/* close */
+.close{padding:clamp(70px,12vh,140px) 0;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 100%,#2a1a14 0%,var(--bg) 62%)}
+.close .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:860px){.close .grid{grid-template-columns:minmax(0,1fr)}}
+.phx{position:relative;aspect-ratio:1/1;max-height:560px;width:100%;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--bg)}
+.phx canvas{position:absolute;inset:0;width:100%;height:100%}
+.close .txt p{max-width:60ch}
+.close .txt p:last-child{font-family:var(--serif);font-style:italic;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;color:var(--gold2)}
+.ends{padding:clamp(64px,10vh,120px) 0;background:var(--bg2);border-top:1px solid var(--line)}
+.ends .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px;margin-top:2rem}
+.ends article{border-top:3px solid var(--c);background:var(--bg);border-radius:0 0 18px 18px;padding:20px 22px}
+.ends h3{font-size:1.7rem;color:var(--c)}
+.ends .tl1{color:var(--muted);font-size:.92rem;margin:.3rem 0 .8rem}
+.chain{font-size:.95rem;line-height:1.9;margin:0}
+.chain a{white-space:nowrap;text-decoration:none;color:var(--text);border-bottom:1px dotted var(--gold3)}
+.chain a:hover{color:var(--cream)}
+.chain span{color:var(--c);opacity:.7}
+.more{display:flex;flex-wrap:wrap;gap:12px;margin-top:2.4rem}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;border:1px solid var(--gold);color:var(--cream)}
+.btn.solid{background:var(--gold);color:#16142a}
+.btn:hover{border-color:var(--cream)}
+footer{padding:56px 0 70px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+footer p{max-width:66ch}
+
+/* motion */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.ev.rv.in.dim{opacity:.32}
+@keyframes spin{to{transform:rotate(360deg)}}
+.spin{transform-origin:200px 200px;animation:spin 60s linear infinite}
+.spin.slow{animation-duration:140s}
+@keyframes hum{0%,100%{opacity:.35}50%{opacity:1}}
+.hum{animation:hum 3.6s ease-in-out infinite}
+@keyframes fallr{0%{transform:scale(1)}100%{transform:scale(.618)}}
+.fallr{transform-origin:200px 200px;animation:fallr 4s ease-in infinite alternate}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.spin,.hum,.fallr{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a href="../">B-Art 618</a>
+  <span>Stories</span>
+</header>
+
+<section class="hero" aria-labelledby="t">
+  <canvas id="hero" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <p class="kicker">The living lineage</p>
+    <h1 id="t">One story, told for <em>2,500 years.</em></h1>
+    <p>A Greek with a string. A forester watching a trout. An engineer wrapping a copper ring around a dying geranium. An architect handed the instruments of two forgotten Frenchmen. A voice on Ibiza. Each of them found the same thing from a different side: life moves inward in spirals, measures itself in one ratio, sings, and takes shape from its song. Here they are together, in the order they lived.</p>
+    <p class="byline">{{N}} people · {{NE}} eras · six threads · retold by B-Art 618</p>
+  </div>
+</section>
+
+<section class="threads" id="threads" aria-labelledby="h-threads">
+  <div class="wrap">
+    <p class="kicker">How to read it</p>
+    <h2 id="h-threads">Six threads, woven through time</h2>
+    <p class="lead">Every person on this page carries one or more threads. Choose a thread to light it up and fold the rest away, or pick <em>Turning points</em> for the fifteen moments that changed the story. Each column in the chart is one person, oldest on the left; click a column to jump to their story.</p>
+    <div class="chips" role="group" aria-label="Filter the timeline">
+      <button type="button" class="all" data-f="all" aria-pressed="true"><i></i>Everyone</button>{{CHIPS}}<button type="button" class="tpb" data-f="turn" aria-pressed="false"><i></i>Turning points</button>
+    </div>
+    <p class="status" id="status" aria-live="polite"></p>
+    <div class="braid" id="braid">
+{{BRAID}}
+    </div>
+    <p class="hint">On a phone, swipe the chart sideways.</p>
+  </div>
+</section>
+
+<nav class="eras" aria-label="Eras">
+  <div class="wrap scroll">{{NAV}}</div>
+</nav>
+
+<main>
+{{ERAS}}
+
+<section class="close" id="phoenix" aria-labelledby="h-phx">
+  <div class="wrap grid">
+    <div class="txt rv">
+      <p class="kicker">VIII · February 2027</p>
+      <h2 id="h-phx">{{PHOENIX_TITLE}}</h2>
+      {{PHOENIX}}
+    </div>
+    <div class="phx rv"><canvas id="phx" aria-hidden="true"></canvas></div>
+  </div>
+</section>
+
+<section class="ends" id="threads-end" aria-labelledby="h-ends">
+  <div class="wrap">
+    <p class="kicker">The threads, end to end</p>
+    <h2 id="h-ends">Follow one thread through the whole story</h2>
+    <p class="lead">Each line runs in time order. Click a name to jump to that person.</p>
+    <div class="cards">
+    {{CHAINS}}
+    </div>
+    <div class="more">
+      <a class="btn solid" href="dan-winter/">Dan Winter's energetics in nine stories</a>
+      <a class="btn" href="../shop/">The golden-ratio tools in the shop</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Retold by B-Art 618 from the published work of the people named on this page, with original text and drawings. Follow their own work through the links in each story. <em>Be your own art.</em></p>
+    <p><a href="../">Home</a> · <a href="dan-winter/">Dan Winter</a> · <a href="../shop/">Shop</a> · <a href="../disclosure/">Disclosure</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const PHI = (1 + Math.sqrt(5)) / 2;
+
+  /* reveal on scroll */
+  const rv = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window && !reduce) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px'});
+    rv.forEach(el => io.observe(el));
+  } else rv.forEach(el => el.classList.add('in'));
+
+  /* filter */
+  const chips = document.querySelectorAll('.chips button');
+  const evs = document.querySelectorAll('.ev');
+  const braid = document.getElementById('braid');
+  const cols = braid.querySelectorAll('.col');
+  const lanes = braid.querySelectorAll('.lane');
+  const status = document.getElementById('status');
+  function apply(f) {
+    chips.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === f)));
+    const match = el => f === 'all' || (f === 'turn' ? el.classList.contains('turn') || el.dataset.turn === '1' : el.dataset.t.split(' ').includes(f));
+    let n = 0;
+    evs.forEach(el => { const m = match(el); el.classList.toggle('dim', !m); if (m) n++; });
+    braid.classList.toggle('f', f !== 'all');
+    cols.forEach(c => { const ev = document.getElementById(c.dataset.id); c.classList.toggle('off', ev.classList.contains('dim')); });
+    lanes.forEach(l => l.classList.toggle('on', l.dataset.t === f));
+    const label = f === 'all' ? '' : document.querySelector('.chips button[data-f="' + f + '"]').textContent.trim();
+    status.textContent = f === 'all' ? '' : label + ': ' + n + ' of ' + evs.length + ' people. The others are folded down to their names.';
+  }
+  chips.forEach(b => b.addEventListener('click', () => apply(b.dataset.f)));
+
+  /* era nav highlight */
+  const navLinks = [...document.querySelectorAll('nav.eras a')];
+  if ('IntersectionObserver' in window) {
+    const secs = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    const so = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) navLinks.forEach(a => {
+        const on = a.getAttribute('href') === '#' + e.target.id;
+        a.classList.toggle('on', on);
+        if (on && a.scrollIntoView && innerWidth < 900) a.parentElement.scrollTo({left: a.offsetLeft - 24, behavior: reduce ? 'auto' : 'smooth'});
+      });
+    }), {rootMargin: '-45% 0px -50% 0px'});
+    secs.forEach(s => so.observe(s));
+  }
+
+  /* canvases */
+  function fit(c) {
+    const r = c.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2);
+    c.width = Math.max(1, Math.round(r.width * d)); c.height = Math.max(1, Math.round(r.height * d));
+    return {w: c.width, h: c.height, d};
+  }
+  function scene(c, draw) {
+    let s = fit(c), vis = true, t0 = performance.now(), raf = 0;
+    addEventListener('resize', () => { s = fit(c); if (reduce) draw(c.getContext('2d'), s, 0); });
+    if ('IntersectionObserver' in window) new IntersectionObserver(es => { vis = es[0].isIntersecting; if (vis && !reduce && !raf) loop(); }).observe(c);
+    const ctx = c.getContext('2d');
+    function loop() { raf = 0; if (!vis) return; draw(ctx, s, (performance.now() - t0) / 1000); raf = requestAnimationFrame(loop); }
+    if (reduce) draw(ctx, s, 0); else loop();
+  }
+
+  /* hero: every person a point on a golden spiral, oldest at the rim, spiralling in toward now */
+  const COLS = [{{HEROCOLS}}];
+  scene(document.getElementById('hero'), (x, s, t) => {
+    const {w, h, d} = s; x.clearRect(0, 0, w, h);
+    const wide = w > 900 * d; const cx = w * (wide ? .72 : .5), cy = h * (wide ? .4 : .2), R = wide ? Math.min(w, h) * .44 : Math.min(w * .5, h * .19);
+    const rot = t * .05, N = COLS.length;
+    x.lineWidth = 1 * d; x.strokeStyle = 'rgba(201,164,92,.22)'; x.beginPath();
+    for (let i = 0; i <= 400; i++) {
+      const th = i / 400 * 5 * Math.PI, r = R * Math.pow(PHI, -th / (Math.PI / 2) * .5);
+      const X = cx + r * Math.cos(th + rot), Y = cy + r * Math.sin(th + rot);
+      i ? x.lineTo(X, Y) : x.moveTo(X, Y);
+    }
+    x.stroke();
+    for (let i = 0; i < N; i++) {
+      const th = i / (N - 1) * 5 * Math.PI, r = R * Math.pow(PHI, -th / (Math.PI / 2) * .5);
+      const X = cx + r * Math.cos(th + rot), Y = cy + r * Math.sin(th + rot);
+      const tw = .55 + .45 * Math.sin(t * 1.3 + i * 2.4);
+      const g = x.createRadialGradient(X, Y, 0, X, Y, 14 * d);
+      g.addColorStop(0, COLS[i]); g.addColorStop(1, 'rgba(0,0,0,0)');
+      x.globalAlpha = .35 * tw; x.fillStyle = g; x.beginPath(); x.arc(X, Y, 14 * d, 0, 7); x.fill();
+      x.globalAlpha = .9; x.fillStyle = COLS[i]; x.beginPath(); x.arc(X, Y, (2.2 + 1.4 * tw) * d, 0, 7); x.fill();
+    }
+    x.globalAlpha = 1;
+    const core = x.createRadialGradient(cx, cy, 0, cx, cy, 40 * d);
+    core.addColorStop(0, 'rgba(245,240,230,.75)'); core.addColorStop(1, 'rgba(245,240,230,0)');
+    x.fillStyle = core; x.beginPath(); x.arc(cx, cy, 40 * d, 0, 7); x.fill();
+  });
+
+  /* phoenix: embers spiral inward, then rise */
+  const P = [];
+  for (let i = 0; i < 260; i++) P.push({a: Math.random() * 7, r: Math.random(), s: .4 + Math.random() * .8, o: Math.random()});
+  scene(document.getElementById('phx'), (x, s, t) => {
+    const {w, h, d} = s; x.clearRect(0, 0, w, h);
+    const cx = w / 2, cy = h * .62, R = Math.min(w, h) * .42;
+    x.globalCompositeOperation = 'lighter';
+    for (const p of P) {
+      const ph = (p.o + t * .06 * p.s) % 1;
+      let X, Y, a;
+      if (ph < .62) { const k = ph / .62, r = R * (1 - k) * (.6 + .4 * p.r); const th = p.a + k * 9; X = cx + r * Math.cos(th); Y = cy + r * Math.sin(th) * .42; a = .25 + .6 * k; }
+      else { const k = (ph - .62) / .38; const sp = 1 + k * 5; X = cx + Math.sin(p.a * 3 + k * 6) * sp * 10 * d * (p.r + .3) + Math.cos(p.a) * k * R * .5 * (p.r - .5); Y = cy - k * h * .62; a = .85 * (1 - k); }
+      const hue = ph < .62 ? '230,180,90' : '255,' + Math.round(200 - 90 * (ph - .62) / .38) + ',110';
+      x.fillStyle = 'rgba(' + hue + ',' + a.toFixed(3) + ')';
+      x.beginPath(); x.arc(X, Y, (1 + p.r * 1.8) * d, 0, 7); x.fill();
+    }
+    x.globalCompositeOperation = 'source-over';
+    const g = x.createRadialGradient(cx, cy, 0, cx, cy, 60 * d);
+    g.addColorStop(0, 'rgba(255,226,170,.85)'); g.addColorStop(1, 'rgba(255,200,120,0)');
+    x.fillStyle = g; x.beginPath(); x.arc(cx, cy, 60 * d, 0, 7); x.fill();
+  });
+})();
+</script>
+</body>
+</html>

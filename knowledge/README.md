@@ -16,8 +16,10 @@ inside it.
 | [`06-dan-winter.md`](06-dan-winter.md) | Dan Winter's teachings step by step: implosion, φ wave nesting, gravity, heart coherence, bliss, DNA, the Alphabet of the Heart, fractal fields; a map of his archive |
 | [`07-biogeometry-ibrahim-karim.md`](07-biogeometry-ibrahim-karim.md) | BioGeometry: the physics of quality, BG3, negative green, the tools, Hemberg and Egypt |
 | [`08-unified-energetics.md`](08-unified-energetics.md) | Motion, ratio and form as one teaching; how it joins Human Design, the Gene Keys and 2027; how it shows up at B-Art 618 |
+| [`09-lineage-timeline.md`](09-lineage-timeline.md) | The whole lineage in time order: 44 people from Pythagoras, Kepler and Lakhovsky to Pollack and Haramein, six threads, seven eras, ending in 2027 |
 
-The public story page on Dan Winter's work is [`/stories/dan-winter/`](../stories/dan-winter/index.html).
+The public story pages are the lineage timeline [`/stories/`](../stories/index.html) (generated from
+`src/lineage/`) and Dan Winter's nine stories [`/stories/dan-winter/`](../stories/dan-winter/index.html).
 
 ## Quick glossary
 

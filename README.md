@@ -16,7 +16,8 @@ visitor to the maker's own store, where they check out.
 | `shop/` | The full collection with filters and sorting (generated) |
 | `products/<slug>/` | One page per product (generated) |
 | `disclosure/` | Affiliate disclosure and wellness note (generated) |
-| `stories/dan-winter/` | Dan Winter's energetics told as nine illustrated stories (hand-written page, linked from the menu as **Stories**) |
+| `stories/` | The living lineage: one timeline of 44 people from Pythagoras to 2027, linked from the menu as **Stories**. Generated: edit `src/lineage/data.py`, run `python3 src/lineage/gen.py` |
+| `stories/dan-winter/` | Dan Winter's energetics told as nine illustrated stories (hand-written page) |
 | `knowledge/` | The project's knowledge base; see `CLAUDE.md` |
 | `assets/css/site.css` | All styles |
 | `assets/js/site.js` | Hero animation, scroll reveals, shop filters, product gallery |
