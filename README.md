@@ -119,6 +119,7 @@ The body is markdown, plus three extras:
   to keep proven patterns (sunflower and pinecone spirals, Fibonacci maths) apart from
   popular but disputed claims (the Parthenon, the Mona Lisa, "perfect" faces, the nautilus).
 - `:::philosophy …` for B-Art618's own beliefs, such as 618 as a lifetime harmonic.
+- `:::history …` for a history panel about a person or idea; pair it with an `:::often` box for any claims they made.
 - `{{figure:name}}` for a drawn diagram: golden-line, golden-angle, sunflower,
   golden-spiral, golden-rectangle, pentagram or flower-of-life.
 

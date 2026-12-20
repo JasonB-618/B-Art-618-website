@@ -392,6 +392,10 @@ ul,ol{margin:0;padding:0;list-style:none}
 .callout-often .callout-label{color:#9a5a22}
 .callout-philosophy{border-left-color:var(--gold)}
 .callout-philosophy .callout-label{color:var(--gold-3)}
+.callout-history{border-left-color:var(--ink);background:#f6efe1}
+.callout-history .callout-label{color:var(--ink)}
+.callout-history h3{margin:.1rem 0 .7rem}
+.callout-history .fig{margin:1.2rem 0;background:#fffdf8}
 .sources{margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--line-dark)}
 .sources h2{font-family:var(--sans)!important;font-size:.74rem!important;font-weight:600!important;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-3)!important;margin:0 0 .8rem!important}
 .sources ol{font-size:.86rem;line-height:1.55;gap:.5rem}

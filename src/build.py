@@ -331,7 +331,7 @@ def write(rel, content):
 # Each file in src/content/ is one page: a front-matter block between --- lines, then markdown.
 # Pages with a "step" form the learning tunnel (1 -> 7, then the shop). Supported markdown:
 # ## and ### headings, paragraphs, - and 1. lists, | tables |, **bold**, *italic*, [links](url),
-# :::evidence / :::often / :::philosophy callouts (closed with :::) and {{figure:name}}.
+# :::evidence / :::often / :::philosophy / :::history callouts (closed with :::) and {{figure:name}}.
 
 CONTENT = SRC / "content"
 NAV_PAGES = ("golden-ratio", "nature", "sacred-geometry", "biogeometry", "why-618")
@@ -390,7 +390,8 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
-CALLOUTS = {"evidence": "callout-evidence", "often": "callout-often", "philosophy": "callout-philosophy"}
+CALLOUTS = {"evidence": "callout-evidence", "often": "callout-often", "philosophy": "callout-philosophy",
+            "history": "callout-history"}
 
 
 def markdown(md, root):
@@ -577,6 +578,20 @@ def fig_flower_of_life():
     return _svg(300, 300, inner, "The Flower of Life: nineteen equal overlapping circles inside a larger circle.")
 
 
+def fig_split_rings():
+    """Lakhovsky-style nested open rings: each ring has a gap, and neighbouring gaps face opposite ways."""
+    cx, cy, gap = 150, 150, math.radians(16)
+    rings = []
+    for i, r in enumerate((128, 104, 82, 62, 44, 28, 15)):
+        mid = -math.pi / 2 if i % 2 == 0 else math.pi / 2
+        a0, a1 = mid + gap / 2, mid + 2 * math.pi - gap / 2
+        x0, y0 = cx + r * math.cos(a0), cy + r * math.sin(a0)
+        x1, y1 = cx + r * math.cos(a1), cy + r * math.sin(a1)
+        rings.append(f'<path d="M{x0:.1f} {y0:.1f} A{r} {r} 0 1 1 {x1:.1f} {y1:.1f}"/>')
+    inner = f'<g fill="none" stroke="{GOLD}" stroke-width="5" stroke-linecap="round">{"".join(rings)}</g>'
+    return _svg(300, 300, inner, "Lakhovsky's oscillating circuits: nested open rings, each with a gap, the gaps of neighbouring rings facing opposite ways.")
+
+
 FIGURES = {
     "golden-line": (fig_golden_line, "Cut a line so the whole is to the longer part as the longer part is to the shorter. Both ratios are φ."),
     "golden-angle": (fig_golden_angle, "The golden angle: a full turn split in the golden ratio."),
@@ -585,6 +600,7 @@ FIGURES = {
     "golden-rectangle": (fig_golden_rectangle, "The golden rectangle: 1.618 by 1."),
     "pentagram": (fig_pentagram, "The pentagon and pentagram are built from φ."),
     "flower-of-life": (fig_flower_of_life, "The Flower of Life: equal circles, each centred where others cross."),
+    "split-rings": (fig_split_rings, "Lakhovsky's 'oscillating circuits', after his 1934 US patent: open copper rings, one inside another, each with a small gap, and neighbouring gaps facing opposite ways. A simplified drawing; the ring sizes are illustrative."),
 }
 
 
