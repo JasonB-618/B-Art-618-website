@@ -87,7 +87,7 @@
       "handle": "introducing-bio-arc-coherent-light-therapy-a-new-frontier-in-light-technologywe-are-excited-to-announce-the-official-launch-of-our-bio-arc-coherent-light-therapy-device-bringing-together-photobiomodulation-harmonic-geometry-and-structured-light-interf",
       "name": "Bio Arc Coherent Light Device",
       "category": "light",
-      "price": 391,
+      "price": 392,
       "badge": "New · Launch edition",
       "featured": true,
       "tagline": "Five wavelengths, reflected through golden geometry.",
@@ -221,7 +221,7 @@
           "bg": "#000000"
         }
       ],
-      "price_aud": 605,
+      "price_aud": 601,
       "available": true
     },
     {
@@ -295,7 +295,7 @@
           "bg": "#faf8f7"
         }
       ],
-      "price_aud": 212,
+      "price_aud": 211,
       "available": true
     },
     {
@@ -303,7 +303,7 @@
       "handle": "bio-arc-harmonizer-disc-180mm-white-emf-harmonization-copper-gold-plated",
       "name": "Bio Arc Harmonizer Disc, White",
       "category": "space",
-      "price": 145,
+      "price": 146,
       "badge": "180 mm",
       "featured": false,
       "tagline": "The same golden geometry, in a clean white finish.",
@@ -387,7 +387,7 @@
           "bg": "#fefefe"
         }
       ],
-      "price_aud": 224,
+      "price_aud": 223,
       "available": true
     },
     {
@@ -467,7 +467,7 @@
           "bg": "#90907b"
         }
       ],
-      "price_aud": 188,
+      "price_aud": 187,
       "available": true
     },
     {
@@ -475,7 +475,7 @@
       "handle": "spiral-fractal-antenna-paket-of-2",
       "name": "Spiral Fractal Antenna, 2-Pack",
       "category": "space",
-      "price": 113,
+      "price": 114,
       "badge": "Pack of 2",
       "featured": false,
       "tagline": "The spiral is nature's oldest pattern.",
@@ -566,7 +566,7 @@
           "bg": "#ffffff"
         }
       ],
-      "price_aud": 174,
+      "price_aud": 173,
       "available": true
     },
     {
@@ -574,7 +574,7 @@
       "handle": "bioimpeller-water-restructure-device",
       "name": "BioVortexer Bottle",
       "category": "water",
-      "price": 696,
+      "price": 698,
       "badge": "Handcrafted · First edition",
       "featured": true,
       "tagline": "Water that moves the way a mountain stream moves.",
@@ -652,7 +652,7 @@
           "bg": "#052c27"
         }
       ],
-      "price_aud": 1076,
+      "price_aud": 1070,
       "available": false
     },
     {
@@ -660,7 +660,7 @@
       "handle": "the-biovortexer-booster-1-inch-coherent-water-technology-water-filter-inset-food-grade-nylon-certify",
       "name": "BioVortexer Booster, 1\"",
       "category": "water",
-      "price": 885,
+      "price": 887,
       "badge": "Entry model",
       "featured": false,
       "tagline": "Pure vortex motion, built for everyday flow.",
@@ -714,7 +714,7 @@
           "bg": "#06050a"
         }
       ],
-      "price_aud": 1368,
+      "price_aud": 1360,
       "available": true
     },
     {
@@ -722,7 +722,7 @@
       "handle": "the-biovortexer-ovoid-1-inch-model-coherent-water-technology-water-filter-inset-traditionally-cast-with-pure-copper-and-silver",
       "name": "BioVortexer Ovoid, 1\"",
       "category": "water",
-      "price": 2191,
+      "price": 2196,
       "badge": "Flagship",
       "featured": false,
       "tagline": "The most refined BioVortexer, cast in Tridatu alloy.",
@@ -780,7 +780,7 @@
           "bg": "#ffffff"
         }
       ],
-      "price_aud": 3387,
+      "price_aud": 3367,
       "available": true
     },
     {
@@ -788,7 +788,7 @@
       "handle": "biovortexer-water-restructure-the-most-powerful-device-on-the-planet-make-with-copper-and-silver-metals",
       "name": "BioVortexer Max Flow, 1½\"",
       "category": "water",
-      "price": 2091,
+      "price": 2096,
       "badge": "Heavy duty",
       "featured": false,
       "tagline": "Industrial-grade vortex for water that works hard.",
@@ -860,7 +860,7 @@
           "bg": "#c6c6c1"
         }
       ],
-      "price_aud": 3233,
+      "price_aud": 3214,
       "available": true
     },
     {
@@ -868,7 +868,7 @@
       "handle": "bio-arc-jewelry",
       "name": "Bio Arc Sacred Geometry Pendant",
       "category": "wear",
-      "price": 261,
+      "price": 262,
       "badge": "First edition · Limited",
       "featured": true,
       "tagline": "Wear the proportion of growth.",
@@ -943,7 +943,7 @@
           "bg": "#f3f2ee"
         }
       ],
-      "price_aud": 404,
+      "price_aud": 401,
       "available": true
     },
     {
@@ -1031,7 +1031,7 @@
           "bg": "#fefefe"
         }
       ],
-      "price_aud": 85,
+      "price_aud": 84,
       "available": true
     }
   ]

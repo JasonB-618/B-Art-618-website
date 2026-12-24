@@ -36,7 +36,7 @@ The geometry: the five Platonic solids, φ in the icosahedron, dodecahedron and 
 :::
 
 :::often Often said
-Claims that these shapes carry energy, heal, or encode a hidden code of creation belong to spiritual tradition and personal practice. They're meaningful to many people, but they aren't scientific findings.
+Claims that these shapes carry energy, heal, or encode a hidden code of creation belong to spiritual tradition and personal practice. They're meaningful to many people, but they aren't scientific findings. In most traditions, sacred geometry works as a metaphor for universal order, seen especially in religious architecture.
 :::
 
 ## Sources
@@ -45,3 +45,4 @@ Claims that these shapes carry energy, heal, or encode a hidden code of creation
 2. Plato, *Timaeus*, 53c–56c.
 3. M. Livio (2002), *The Golden Ratio: The Story of Phi*. Broadway Books.
 4. Jain 108, sacred geometry teaching: [jain108.com](https://jain108.com)
+5. EBSCO Research Starters, "Sacred geometry": [ebsco.com](https://www.ebsco.com/research-starters/religion-and-philosophy/sacred-geometry)
