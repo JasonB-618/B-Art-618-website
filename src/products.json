@@ -87,7 +87,7 @@
       "handle": "introducing-bio-arc-coherent-light-therapy-a-new-frontier-in-light-technologywe-are-excited-to-announce-the-official-launch-of-our-bio-arc-coherent-light-therapy-device-bringing-together-photobiomodulation-harmonic-geometry-and-structured-light-interf",
       "name": "Bio Arc Coherent Light Device",
       "category": "light",
-      "price": 392,
+      "price": 391,
       "badge": "New · Launch edition",
       "featured": true,
       "tagline": "Five wavelengths, reflected through golden geometry.",
@@ -221,7 +221,7 @@
           "bg": "#000000"
         }
       ],
-      "price_aud": 601,
+      "price_aud": 603,
       "available": true
     },
     {
@@ -229,7 +229,7 @@
       "handle": "bio-arc-disc-180mm-emf-harmonization-copper-gold-plated",
       "name": "Bio Arc Harmonizer Disc, Black",
       "category": "space",
-      "price": 138,
+      "price": 137,
       "badge": "180 mm",
       "featured": true,
       "tagline": "Ancient geometry, modern form. A golden-ratio disc for any room.",
@@ -295,7 +295,7 @@
           "bg": "#faf8f7"
         }
       ],
-      "price_aud": 211,
+      "price_aud": 212,
       "available": true
     },
     {
@@ -387,7 +387,7 @@
           "bg": "#fefefe"
         }
       ],
-      "price_aud": 223,
+      "price_aud": 224,
       "available": true
     },
     {
@@ -566,7 +566,7 @@
           "bg": "#ffffff"
         }
       ],
-      "price_aud": 173,
+      "price_aud": 174,
       "available": true
     },
     {
@@ -574,7 +574,7 @@
       "handle": "bioimpeller-water-restructure-device",
       "name": "BioVortexer Bottle",
       "category": "water",
-      "price": 696,
+      "price": 695,
       "badge": "Handcrafted · First edition",
       "featured": true,
       "tagline": "Water that moves the way a mountain stream moves.",
@@ -652,7 +652,7 @@
           "bg": "#052c27"
         }
       ],
-      "price_aud": 1069,
+      "price_aud": 1074,
       "available": false
     },
     {
@@ -660,7 +660,7 @@
       "handle": "the-biovortexer-booster-1-inch-coherent-water-technology-water-filter-inset-food-grade-nylon-certify",
       "name": "BioVortexer Booster, 1\"",
       "category": "water",
-      "price": 885,
+      "price": 884,
       "badge": "Entry model",
       "featured": false,
       "tagline": "Pure vortex motion, built for everyday flow.",
@@ -714,7 +714,7 @@
           "bg": "#06050a"
         }
       ],
-      "price_aud": 1359,
+      "price_aud": 1365,
       "available": true
     },
     {
@@ -722,7 +722,7 @@
       "handle": "the-biovortexer-ovoid-1-inch-model-coherent-water-technology-water-filter-inset-traditionally-cast-with-pure-copper-and-silver",
       "name": "BioVortexer Ovoid, 1\"",
       "category": "water",
-      "price": 2191,
+      "price": 2187,
       "badge": "Flagship",
       "featured": false,
       "tagline": "The most refined BioVortexer, cast in Tridatu alloy.",
@@ -780,7 +780,7 @@
           "bg": "#ffffff"
         }
       ],
-      "price_aud": 3365,
+      "price_aud": 3379,
       "available": true
     },
     {
@@ -788,7 +788,7 @@
       "handle": "biovortexer-water-restructure-the-most-powerful-device-on-the-planet-make-with-copper-and-silver-metals",
       "name": "BioVortexer Max Flow, 1½\"",
       "category": "water",
-      "price": 2092,
+      "price": 2087,
       "badge": "Heavy duty",
       "featured": false,
       "tagline": "Industrial-grade vortex for water that works hard.",
@@ -860,7 +860,7 @@
           "bg": "#c6c6c1"
         }
       ],
-      "price_aud": 3212,
+      "price_aud": 3225,
       "available": true
     },
     {
@@ -943,7 +943,7 @@
           "bg": "#f3f2ee"
         }
       ],
-      "price_aud": 401,
+      "price_aud": 403,
       "available": true
     },
     {
@@ -1031,7 +1031,7 @@
           "bg": "#fefefe"
         }
       ],
-      "price_aud": 84,
+      "price_aud": 85,
       "available": true
     }
   ]
